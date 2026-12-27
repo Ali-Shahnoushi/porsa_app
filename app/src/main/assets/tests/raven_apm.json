@@ -1,0 +1,298 @@
+{
+  "id": "raven_apm",
+  "title": "تست هوش تحلیلی و پیشرفته ریون (APM)",
+  "timeLimitSeconds": 2400,
+  "mean": 21.0,
+  "stdDev": 6.5,
+  "questions": [
+    {
+      "id": 1,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_01.png",
+      "correctOption": "D",
+      "logicExplanation": "افزایش پلکانی تعداد نقاط (+1 در سطر و +1 در ستون) ← پاسخ دارای 5 نقطه است."
+    },
+    {
+      "id": 2,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_02.png",
+      "correctOption": "D",
+      "logicExplanation": "دوران زاویه‌ای منظم (45 درجه در سطر و 90 درجه در ستون) ← زاویه نهایی 0 درجه."
+    },
+    {
+      "id": 3,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_03.png",
+      "correctOption": "D",
+      "logicExplanation": "توزیع سه‌گانه (مربع لاتین): هر ۳ شکل و هر ۳ حالت رنگ/بافت دقیقاً یک‌بار در هر سطر و ستون می‌آید."
+    },
+    {
+      "id": 4,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_04.png",
+      "correctOption": "E",
+      "logicExplanation": "برهم‌نهی و ترکیب هندسی (جمع گرافیکی): ستون سوم حاصل ترکیب اجزای ستون اول و دوم است."
+    },
+    {
+      "id": 5,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_05.png",
+      "correctOption": "B",
+      "logicExplanation": "تفریق منطقی (XOR): عناصر مشترک بین ستون اول و دوم حذف شده و عناصر باقی‌مانده ستون سوم را می‌سازند."
+    },
+    {
+      "id": 6,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_06.png",
+      "correctOption": "F",
+      "logicExplanation": "قاعده دومحوره تودرتو: شکل بیرونی در هر سطر ثابت و شکل درونی در هر ستون ثابت است."
+    },
+    {
+      "id": 7,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_07.png",
+      "correctOption": "D",
+      "logicExplanation": "تغییر تدریجی اندازه (مقیاس‌بندی) در طول سطر همراه با ثبات نوع شکل در هر سطر."
+    },
+    {
+      "id": 8,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_08.png",
+      "correctOption": "F",
+      "logicExplanation": "چرخش ساعتگرد خانه‌های پرشده در شبکه ۲×۲ در امتداد سطر و ستون."
+    },
+    {
+      "id": 9,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_09.png",
+      "correctOption": "E",
+      "logicExplanation": "افزایش منظم تعداد خطوط موازی (+۱ در هر سطر و ستون) ← پاسخ شامل 5 خط موازی است."
+    },
+    {
+      "id": 10,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_10.png",
+      "correctOption": "A",
+      "logicExplanation": "افزایش پلکانی تعداد نقاط (+1 در سطر و +1 در ستون) ← پاسخ دارای 6 نقطه است."
+    },
+    {
+      "id": 11,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_11.png",
+      "correctOption": "E",
+      "logicExplanation": "دوران زاویه‌ای منظم (45 درجه در سطر و 90 درجه در ستون) ← زاویه نهایی 45 درجه."
+    },
+    {
+      "id": 12,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_12.png",
+      "correctOption": "A",
+      "logicExplanation": "توزیع سه‌گانه (مربع لاتین): هر ۳ شکل و هر ۳ حالت رنگ/بافت دقیقاً یک‌بار در هر سطر و ستون می‌آید."
+    },
+    {
+      "id": 13,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_13.png",
+      "correctOption": "C",
+      "logicExplanation": "برهم‌نهی و ترکیب هندسی (جمع گرافیکی): ستون سوم حاصل ترکیب اجزای ستون اول و دوم است."
+    },
+    {
+      "id": 14,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_14.png",
+      "correctOption": "B",
+      "logicExplanation": "تفریق منطقی (XOR): عناصر مشترک بین ستون اول و دوم حذف شده و عناصر باقی‌مانده ستون سوم را می‌سازند."
+    },
+    {
+      "id": 15,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_15.png",
+      "correctOption": "C",
+      "logicExplanation": "قاعده دومحوره تودرتو: شکل بیرونی در هر سطر ثابت و شکل درونی در هر ستون ثابت است."
+    },
+    {
+      "id": 16,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_16.png",
+      "correctOption": "D",
+      "logicExplanation": "تغییر تدریجی اندازه (مقیاس‌بندی) در طول سطر همراه با ثبات نوع شکل در هر سطر."
+    },
+    {
+      "id": 17,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_17.png",
+      "correctOption": "C",
+      "logicExplanation": "چرخش ساعتگرد خانه‌های پرشده در شبکه ۲×۲ در امتداد سطر و ستون."
+    },
+    {
+      "id": 18,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_18.png",
+      "correctOption": "B",
+      "logicExplanation": "افزایش منظم تعداد خطوط موازی (+۱ در هر سطر و ستون) ← پاسخ شامل 5 خط موازی است."
+    },
+    {
+      "id": 19,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_19.png",
+      "correctOption": "C",
+      "logicExplanation": "افزایش پلکانی تعداد نقاط (+1 در سطر و +1 در ستون) ← پاسخ دارای 7 نقطه است."
+    },
+    {
+      "id": 20,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_20.png",
+      "correctOption": "D",
+      "logicExplanation": "دوران زاویه‌ای منظم (90 درجه در سطر و 45 درجه در ستون) ← زاویه نهایی 90 درجه."
+    },
+    {
+      "id": 21,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_21.png",
+      "correctOption": "E",
+      "logicExplanation": "توزیع سه‌گانه (مربع لاتین): هر ۳ شکل و هر ۳ حالت رنگ/بافت دقیقاً یک‌بار در هر سطر و ستون می‌آید."
+    },
+    {
+      "id": 22,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_22.png",
+      "correctOption": "C",
+      "logicExplanation": "برهم‌نهی و ترکیب هندسی (جمع گرافیکی): ستون سوم حاصل ترکیب اجزای ستون اول و دوم است."
+    },
+    {
+      "id": 23,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_23.png",
+      "correctOption": "C",
+      "logicExplanation": "تفریق منطقی (XOR): عناصر مشترک بین ستون اول و دوم حذف شده و عناصر باقی‌مانده ستون سوم را می‌سازند."
+    },
+    {
+      "id": 24,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_24.png",
+      "correctOption": "E",
+      "logicExplanation": "قاعده دومحوره تودرتو: شکل بیرونی در هر سطر ثابت و شکل درونی در هر ستون ثابت است."
+    },
+    {
+      "id": 25,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_25.png",
+      "correctOption": "B",
+      "logicExplanation": "تغییر تدریجی اندازه (مقیاس‌بندی) در طول سطر همراه با ثبات نوع شکل در هر سطر."
+    },
+    {
+      "id": 26,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_26.png",
+      "correctOption": "B",
+      "logicExplanation": "چرخش ساعتگرد خانه‌های پرشده در شبکه ۲×۲ در امتداد سطر و ستون."
+    },
+    {
+      "id": 27,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_27.png",
+      "correctOption": "B",
+      "logicExplanation": "افزایش منظم تعداد خطوط موازی (+۱ در هر سطر و ستون) ← پاسخ شامل 5 خط موازی است."
+    },
+    {
+      "id": 28,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_28.png",
+      "correctOption": "C",
+      "logicExplanation": "افزایش پلکانی تعداد نقاط (+1 در سطر و +2 در ستون) ← پاسخ دارای 9 نقطه است."
+    },
+    {
+      "id": 29,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_29.png",
+      "correctOption": "B",
+      "logicExplanation": "دوران زاویه‌ای منظم (90 درجه در سطر و 45 درجه در ستون) ← زاویه نهایی 135 درجه."
+    },
+    {
+      "id": 30,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_30.png",
+      "correctOption": "F",
+      "logicExplanation": "توزیع سه‌گانه (مربع لاتین): هر ۳ شکل و هر ۳ حالت رنگ/بافت دقیقاً یک‌بار در هر سطر و ستون می‌آید."
+    },
+    {
+      "id": 31,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_31.png",
+      "correctOption": "F",
+      "logicExplanation": "برهم‌نهی و ترکیب هندسی (جمع گرافیکی): ستون سوم حاصل ترکیب اجزای ستون اول و دوم است."
+    },
+    {
+      "id": 32,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_32.png",
+      "correctOption": "B",
+      "logicExplanation": "تفریق منطقی (XOR): عناصر مشترک بین ستون اول و دوم حذف شده و عناصر باقی‌مانده ستون سوم را می‌سازند."
+    },
+    {
+      "id": 33,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_33.png",
+      "correctOption": "A",
+      "logicExplanation": "قاعده دومحوره تودرتو: شکل بیرونی در هر سطر ثابت و شکل درونی در هر ستون ثابت است."
+    },
+    {
+      "id": 34,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_34.png",
+      "correctOption": "F",
+      "logicExplanation": "تغییر تدریجی اندازه (مقیاس‌بندی) در طول سطر همراه با ثبات نوع شکل در هر سطر."
+    },
+    {
+      "id": 35,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_35.png",
+      "correctOption": "F",
+      "logicExplanation": "چرخش ساعتگرد خانه‌های پرشده در شبکه ۲×۲ در امتداد سطر و ستون."
+    },
+    {
+      "id": 36,
+      "set": "APM",
+      "imageAsset": "images/raven/apm_36.png",
+      "correctOption": "C",
+      "logicExplanation": "افزایش منظم تعداد خطوط موازی (+۱ در هر سطر و ستون) ← پاسخ شامل 5 خط موازی است."
+    }
+  ],
+  "norms": [
+    {
+      "rawRange": "۳۴ تا ۳۶",
+      "iqRange": "۱۳۰ به بالا",
+      "percentile": "صدک ۹۸ به بالا",
+      "level": "بسیار ممتاز (سطح تیزهوش)",
+      "strategy": "واگذاری نقش‌های راهبردی، پژوهش در مرزهای دانش و مدل‌سازی پیچیده"
+    },
+    {
+      "rawRange": "۲۸ تا ۳۳",
+      "iqRange": "۱۱۵ تا ۱۲۹",
+      "percentile": "صدک ۸۴ تا ۹۷",
+      "level": "عملکرد هوشی برتر",
+      "strategy": "حل مسائل داده‌محور چندبعدی و توسعه تفکر منطقی انتقادی"
+    },
+    {
+      "rawRange": "۱۷ تا ۲۷",
+      "iqRange": "۹۰ تا ۱۱۴",
+      "percentile": "صدک ۲۵ تا ۸۳",
+      "level": "دامنه متوسط و استاندارد",
+      "strategy": "تمرینات بهبود حافظه کاری، شطرنج و پردازش ساختاریافته سناریوها"
+    },
+    {
+      "rawRange": "۱۲ تا ۱۶",
+      "iqRange": "۸۰ تا ۸۹",
+      "percentile": "صدک ۹ تا ۲۴",
+      "level": "متوسط متمایل به پایین",
+      "strategy": "استفاده از شیوه‌های تجسم دیداری و خردکردن مسائل به اجزای گام‌به‌گام"
+    },
+    {
+      "rawRange": "۰ تا ۱۱",
+      "iqRange": "کمتر از ۸۰",
+      "percentile": "صدک کمتر از ۹",
+      "level": "نیازمند ارزیابی جامع",
+      "strategy": "ارزیابی شناختی با آزمون‌های حضوری جامع (مانند مقیاس وکسلر)"
+    }
+  ]
+}

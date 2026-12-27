@@ -1,0 +1,548 @@
+{
+  "id": "holland",
+  "title": "رغبت‌سنج شغلی-تحصیلی هالند (HII)",
+  "questions": [
+    {
+      "id": 1,
+      "subscale": "R",
+      "text": "عیب‌یابی و تعمیر قطعات الکترونیکی، ادوات مکانیکی یا ماشین‌آلات صنعتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 2,
+      "subscale": "R",
+      "text": "هدایت ابزارهای کارگاهی، دستگاه‌های فرز و سیستم‌های دقیق فنی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 3,
+      "subscale": "R",
+      "text": "اشتغال در محیط‌های باز، پروژه‌های عمرانی، نقشه‌برداری اراضی یا کارهای کشاورزی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 4,
+      "subscale": "R",
+      "text": "نجاری، مدل‌سازی با چوب یا ساخت و پرداخت قطعات ملموس با فلز و مصالح ساختمانی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 5,
+      "subscale": "R",
+      "text": "کار بر اساس نقشه‌های تفصیلی ساختمانی، دیاگرام‌های اجرایی و دستورالعمل‌های عملیاتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 6,
+      "subscale": "R",
+      "text": "انجام اموری که حاصل نهایی آن ملموس، فیزیکی و با چشم قابل رؤیت باشد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 7,
+      "subscale": "I",
+      "text": "حل قضایای پیچیده در حوزه‌های ریاضیات، آمار و الگوریتم‌های رایانه‌ای.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 8,
+      "subscale": "I",
+      "text": "طراحی آزمایش‌های فرضیه‌محور در محیط‌های آزمایشگاهی و پژوهشکده‌های علوم پایه.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 9,
+      "subscale": "I",
+      "text": "تحلیل و خواندن مقالات تخصصی جهت کشف سازوکارهای ژنتیکی، زیستی یا فیزیکی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 10,
+      "subscale": "I",
+      "text": "کار با حجم داده‌های کلان و استخراج روابط علّی و همبستگی‌های پنهان میان آن‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 11,
+      "subscale": "I",
+      "text": "تمرکز انفرادی بر مسائل پیچیده تئوریک بدون فشارهای اجتماعی پیرامونی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 12,
+      "subscale": "I",
+      "text": "ساختاردهی و آزمایش نظریه‌های نوین در سامانه‌های پزشکی، زیستی یا نرم‌افزاری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 13,
+      "subscale": "A",
+      "text": "خلق مفاهیم بصری نوین از طریق گرافیک، طراحی دیجیتال، نقاشی یا عکاسی حرفه‌ای.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 14,
+      "subscale": "A",
+      "text": "نویسندگی خلاق، پرداخت متون سناریو، سرودن شعر یا آفرینش روایت‌های ادبی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 15,
+      "subscale": "A",
+      "text": "نوازندگی ادوات موسیقی، تنظیم آواها، صدابرداری هنری یا ایفای نقش در تئاتر.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 16,
+      "subscale": "A",
+      "text": "بازآفرینی فضاهای داخلی، دکوراسیون، دیزاین محصول یا طراحی مد و لباس.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 17,
+      "subscale": "A",
+      "text": "فعالیت در اتمسفری آزاد، پویا، بدون محدودیت‌های پوششی صلب یا آیین‌نامه‌های اداری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 18,
+      "subscale": "A",
+      "text": "مفهوم‌سازی و بازتاب احساسات و جهان‌بینی شخصی به زبان ابزارهای هنری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 19,
+      "subscale": "S",
+      "text": "آموزش و انتقال دانسته‌ها به دیگران، هدایت کارگاه‌های مهارت‌آموزی و مربی‌گری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 20,
+      "subscale": "S",
+      "text": "گوش فرادادن به دغدغه‌های مراجعان، همدردی و همراهی جهت برون‌رفت از بحران‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 21,
+      "subscale": "S",
+      "text": "مشارکت در کمپین‌های انسان‌دوستانه، مؤسسات نیکوکاری و سازمان‌های مردم‌نهاد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 22,
+      "subscale": "S",
+      "text": "همکاری در تیم‌های درمانی یا آموزشی به‌منظور ارتقای کیفیت بهداشت روان و جسمی عامه.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 23,
+      "subscale": "S",
+      "text": "تسهیل بسترهای رشد روانی، شغلی و اجتماعی کودکان، نوجوانان یا همکاران در سازمان.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 24,
+      "subscale": "S",
+      "text": "میانجی‌گری در مشاجرات، کاهش تنش‌های تعاملی و برقراری آشتی در گروه‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 25,
+      "subscale": "E",
+      "text": "تأسیس استارتاپ، هدایت کسب‌وکار تجاری و مدیریت پروژه‌های درآمدزا با ریسک مالی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 26,
+      "subscale": "E",
+      "text": "انجام مذاکرات فشرده، بازاریابی B2B، جذب سرمایه‌گذاران و تکنیک‌های متقاعدسازی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 27,
+      "subscale": "E",
+      "text": "پذیرش جایگاه مدیرعاملی، تعیین استراتژی تیم و صدور دستورات صریح اجرایی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 28,
+      "subscale": "E",
+      "text": "ایراد سخنرانی‌های پرشور تجاری و تأثیرگذاری بر توده‌های مخاطب جهت ترویج ایده.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 29,
+      "subscale": "E",
+      "text": "ورود به بازارهای رقابتی و دستمایه قرار دادن ابزارهای مالی جسورانه برای کسب سود بالا.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 30,
+      "subscale": "E",
+      "text": "تدوین طرح‌های توسعه بازار، شناسایی نقاط فرصت و پیشبرد اهداف توسعه درآمد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 31,
+      "subscale": "C",
+      "text": "سازمان‌دهی اسناد مالیاتی، بالانس ترازنامه‌های حسابداری و ممیزی دفاتر مالی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 32,
+      "subscale": "C",
+      "text": "آرشیو، طبقه‌بندی و بایگانی داده‌ها طبق پروتکل‌ها و چک‌لیست‌های معین سازمانی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 33,
+      "subscale": "C",
+      "text": "ورود دقیق داده‌ها، کار با نرم‌افزارهای ساختاریافته اکسل و پایگاه‌های داده رابطه‌ای.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 34,
+      "subscale": "C",
+      "text": "سنجش کیفیت کالاها بر مبنای استانداردهای ایزو و تطبیق فرآیندها با بخشنامه‌های دولتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 35,
+      "subscale": "C",
+      "text": "تدوین جدول زمان‌بندی صلب، تهیه گزارش‌های آماری اداری و ثبت منظم جریان کار.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 36,
+      "subscale": "C",
+      "text": "خدمت در یک سازمان ریشه‌دار، پایدار، دارای امنیت استخدامی و شرح وظایف تعریف‌شده.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 37,
+      "subscale": "R",
+      "text": "کار با ابزارهای برقی، جوشکاری، نجاری یا تعمیرات خودرو و موتور.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 38,
+      "subscale": "R",
+      "text": "نصب و راه‌اندازی تجهیزات شبکه، سرورهای فیزیکی یا سیستم‌های امنیتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 39,
+      "subscale": "R",
+      "text": "انجام فعالیت‌های ورزشی حرفه‌ای، کوهنوردی یا کارهای میدانی پرانرژی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 40,
+      "subscale": "R",
+      "text": "ساخت نمونه‌های اولیه (Prototype) سخت‌افزاری، رباتیک یا ماکت‌های صنعتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 41,
+      "subscale": "R",
+      "text": "کار در مزارع، گلخانه‌ها، جنگل‌بانی یا پروژه‌های منابع طبیعی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 42,
+      "subscale": "R",
+      "text": "هدایت وسایل نقلیه سنگین، پهپادها، کشتی یا هواپیما.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 43,
+      "subscale": "I",
+      "text": "برنامه‌نویسی، طراحی الگوریتم‌های هوشمند و یادگیری ماشین (Machine Learning).",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 44,
+      "subscale": "I",
+      "text": "تحقیق درباره ریشه‌های بیماری‌ها، ژنتیک یا زیست‌فناوری در محیط پژوهشی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 45,
+      "subscale": "I",
+      "text": "تحلیل بازارهای مالی و اقتصادی با استفاده از مدل‌های ریاضی و آماری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 46,
+      "subscale": "I",
+      "text": "بررسی متون علمی تخصصی و نگارش مقالات پژوهشی معتبر.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 47,
+      "subscale": "I",
+      "text": "کشف اشکالات منطقی در سیستم‌های پیچیده نرم‌افزاری یا مهندسی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 48,
+      "subscale": "I",
+      "text": "مطالعه نجوم، فیزیک کوانتوم، علوم شناختی یا فلسفه علم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 49,
+      "subscale": "A",
+      "text": "طراحی رابط کاربری (UI/UX)، موشن‌گرافیک یا انیمیشن‌های سه‌بعدی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 50,
+      "subscale": "A",
+      "text": "عکاسی هنری، کارگردانی، تدوین فیلم یا تولید پادکست‌های خلاقانه.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 51,
+      "subscale": "A",
+      "text": "طراحی لباس، جواهرات، صنایع دستی یا محصولات دارای زیبایی بصری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 52,
+      "subscale": "A",
+      "text": "نقد هنری، بررسی آثار ادبی و تحلیل سبک‌های سینما و تئاتر.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 53,
+      "subscale": "A",
+      "text": "ایده‌پردازی برای کمپین‌های تبلیغاتی خلاقانه و داستان‌سرایی برند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 54,
+      "subscale": "A",
+      "text": "اجرای موسیقی زنده، خوانندگی، نقاشی دیجیتال یا مجسمه‌سازی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 55,
+      "subscale": "S",
+      "text": "مشاوره تحصیلی، شغلی یا روان‌شناختی برای کمک به تصمیم‌گیری افراد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 56,
+      "subscale": "S",
+      "text": "برگزاری کارگاه‌های مهارت‌های زندگی، هوش هیجانی یا ارتباط مؤثر.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 57,
+      "subscale": "S",
+      "text": "مراقبت، آموزش و توانبخشی کودکان، سالمندان یا افراد دارای نیازهای ویژه.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 58,
+      "subscale": "S",
+      "text": "تسهیلگری جلسات گروهی، ایجاد فرهنگ سازمانی مثبت و افزایش همدلی تیمی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 59,
+      "subscale": "S",
+      "text": "فعالیت در حوزه مددکاری اجتماعی، خیریه‌ها و پروژه‌های توسعه محلی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 60,
+      "subscale": "S",
+      "text": "پشتیبانی آموزشی و منتورینگ (Mentoring) نیروهای تازه‌کار در محیط کار.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 61,
+      "subscale": "E",
+      "text": "توسعه کسب‌وکار (Business Development) و امضای قراردادهای کلان تجاری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 62,
+      "subscale": "E",
+      "text": "مدیریت محصول (Product Management) و هدایت تیم‌های چندتخصصی به سمت هدف.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 63,
+      "subscale": "E",
+      "text": "سرمایه‌گذاری در بازار سرمایه، املاک یا استارتاپ‌های نوپا.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 64,
+      "subscale": "E",
+      "text": "فعالیت در حوزه روابط عمومی، دیپلماسی، سیاست‌گذاری یا مدیریت کمپین.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 65,
+      "subscale": "E",
+      "text": "طراحی استراتژی‌های قیمت‌گذاری، فروش سازمانی و افزایش سهم بازار.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 66,
+      "subscale": "E",
+      "text": "ارائه طرح‌های تجاری (Pitching) در برابر سرمایه‌گذاران و هیئت‌مدیره.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 67,
+      "subscale": "C",
+      "text": "حسابرسی مالی، تنظیم اظهارنامه‌های مالیاتی و کنترل بودجه سازمانی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 68,
+      "subscale": "C",
+      "text": "طراحی چک‌لیست‌های تضمین کیفیت (QA) و مستندسازی دقیق فرآیندها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 69,
+      "subscale": "C",
+      "text": "مدیریت پایگاه‌های داده، ورود و پالایش دقیق اطلاعات در سیستم‌های ERP.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 70,
+      "subscale": "C",
+      "text": "برنامه‌ریزی لجستیک، کنترل موجودی انبار و زمان‌بندی دقیق زنجیره تأمین.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 71,
+      "subscale": "C",
+      "text": "تنظیم قراردادهای حقوقی-اداری و اطمینان از انطباق کامل با قوانین.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 72,
+      "subscale": "C",
+      "text": "تهیه گزارش‌های دقیق ماهانه، نمودارهای عملکرد و آرشیو الکترونیکی اسناد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    }
+  ],
+  "profiles": [
+    {
+      "code": "R (واقع‌گرا)",
+      "identity": "ابزارگرا، متمرکز بر ماده، انضمامی",
+      "careers": "مهندسی مکانیک، مهندسی برق صنعتی، مهندسی معدن، جراحی، مکاترونیک",
+      "optimization": "تمرکز بر یادگیری کارگاهی و کسب مدارک عملیاتی فنی"
+    },
+    {
+      "code": "I (جستجوگر)",
+      "identity": "تحلیل‌گر، نظریه‌پرداز، انتزاعی",
+      "careers": "علوم داده، بیوتکنولوژی، داروسازی، اخترفیزیک، هوش مصنوعی",
+      "optimization": "حضور در مراکز تحقیق و توسعه (R&D) و دوره‌های دکتری"
+    },
+    {
+      "code": "A (هنری)",
+      "identity": "بدعت‌گذار، فردگرا، عاطفی",
+      "careers": "طراحی تجربه کاربری (UX)، سینما، ادبیات دراماتیک، معماری، طراحی بازی",
+      "optimization": "ایجاد پورتفولیوی شخصی منسجم و تلفیق هنر با فناوری"
+    },
+    {
+      "code": "S (اجتماعی)",
+      "identity": "تسهیل‌گر، نوع‌دوست، ارتباطی",
+      "careers": "روان‌شناسی، مشاوره خانواده، پرستاری تخصصی، مدیریت منابع انسانی",
+      "optimization": "بازسازی مداوم مرزهای روانی و ارتقای متدهای ارتباط بدون خشونت"
+    },
+    {
+      "code": "E (متهور)",
+      "identity": "رهبرگرا، متقاعدکننده، جاه‌طلب",
+      "careers": "مدیریت کسب‌وکار (MBA)، مدیریت بازرگانی، بازاریابی، حقوق بین‌الملل تجاری",
+      "optimization": "یادگیری مدل‌های کلان مالی، استراتژی رقابتی و فنون چانه‌زنی"
+    },
+    {
+      "code": "C (قراردادی)",
+      "identity": "داده‌پرداز، قاعده‌مند، جزئی‌نگر",
+      "careers": "حسابرسی، مهندسی فرآیندها، مدیریت بانکداری، آمار، امور مالیاتی",
+      "optimization": "تسلط بر نرم‌افزارهای یکپارچه سازمانی (ERP) و ابزارهای داده‌کاوی"
+    }
+  ]
+}

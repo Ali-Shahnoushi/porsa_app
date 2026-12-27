@@ -1,0 +1,683 @@
+{
+  "id": "gardner_mii",
+  "title": "هوش‌های چندگانه گاردنر–مک‌کنزی (MII)",
+  "questions": [
+    {
+      "id": 1,
+      "subscale": "کلامی–زبانی",
+      "text": "علاقه فراوان به مطالعه کتب، نویسندگی، یادداشت‌برداری یا به کار بردن بازی‌های لغوی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 2,
+      "subscale": "کلامی–زبانی",
+      "text": "توانایی بیان دقیق مفاهیم با استفاده از دایره واژگان غنی و ساختارهای جمله‌بندی فصیح.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 3,
+      "subscale": "کلامی–زبانی",
+      "text": "یادگیری بدون زحمت زبان‌های خارجی و تسلط بر تمثیل‌ها، کنایات و ضرب‌المثل‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 4,
+      "subscale": "کلامی–زبانی",
+      "text": "مهارت در چانه‌زنی زبانی، ایراد سخنرانی و اقناع دیگران در مباحث شفاهی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 5,
+      "subscale": "کلامی–زبانی",
+      "text": "حساسیت و واکنش سریع به خطاهای ویرایشی، ساختاری و املایی در متون گوناگون.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 6,
+      "subscale": "منطقی–ریاضی",
+      "text": "اشتیاق به حل معماهای چالش‌برانگیز عددی، فرمول‌ها، پازل‌های منطقی و جداول سودوکو.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 7,
+      "subscale": "منطقی–ریاضی",
+      "text": "رویکرد شکاکانه منطقی و جستجوی ادله علمی و استدلال‌های علّی پیش از پذیرش یک مدعا.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 8,
+      "subscale": "منطقی–ریاضی",
+      "text": "سرعت بالا در تخمین‌های ذهنی اعداد، محاسبات بودجه و درک نسبت‌ها و درصدها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 9,
+      "subscale": "منطقی–ریاضی",
+      "text": "علاقه به سازمان‌دهی داده‌ها در قالب جداول ماتریسی، نمودارهای آماری و سیستم‌های طبقه‌بندی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 10,
+      "subscale": "منطقی–ریاضی",
+      "text": "تجزیه سیستماتیک و گام‌به‌گام قضایای پیچیده به خرده‌مولفه‌های ساختاری ساده‌تر.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 11,
+      "subscale": "دیداری–فضایی",
+      "text": "توانایی بالا در بازنمایی ذهنی تصاویر، چهره‌ها، خطوط توپوگرافی و مسیرهای جغرافیایی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 12,
+      "subscale": "دیداری–فضایی",
+      "text": "ادراک سریع‌تر محتوا در قالب اینفوگرافیک‌ها، چارت‌ها و اشکال هندسی نسبت به متون نوشتاری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 13,
+      "subscale": "دیداری–فضایی",
+      "text": "حساسیت زیبایی‌شناختی به ترکیب رنگ‌ها، تقارن فضایی و هارمونی در دکوراسیون داخلی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 14,
+      "subscale": "دیداری–فضایی",
+      "text": "مهارت در چرخش ذهنی حجم‌های سه‌بعدی و تجسم پرسپکتیو آن‌ها از زوایای پنهان.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 15,
+      "subscale": "دیداری–فضایی",
+      "text": "استفاده غریزی از نقشه‌های ذهنی (Mind Map) و کشیدن طرح‌های نمادین حین یادگیری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 16,
+      "subscale": "بدنی–جنبشی",
+      "text": "فراگیری سریع مهارت‌های ورزشی، مانورهای حرکتی و کارهای دستی ظریف از طریق ممارست فیزیکی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 17,
+      "subscale": "بدنی–جنبشی",
+      "text": "احساس کلافگی و افت تمرکز در شرایط سکون جسمانی و نشستن طولانی‌مدت بر صندلی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 18,
+      "subscale": "بدنی–جنبشی",
+      "text": "تعادل فیزیکی عالی، چابکی و هماهنگی دقیق میان بینایی و فرمان‌های حرکتی دست و اندام‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 19,
+      "subscale": "بدنی–جنبشی",
+      "text": "استفاده طبیعی و هماهنگ از زبان بدن و اشارات حرکتی دست حین ادای مقصود در گفت‌وگو.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 20,
+      "subscale": "بدنی–جنبشی",
+      "text": "ترجیح یادگیری از طریق آزمایش عملی، دستکاری ادوات و تجربه زیسته نسبت به روش‌های سمعی-بصری.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 21,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "تمایز سریع نواک (Pitch)، ضرب‌آهنگ، تحریرهای صوتی و نت‌های ناهماهنگ در اصوات موسیقی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 22,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "اثرپذیری عمیق خلق، تمرکز و سطح برانگیختگی هیجانی از ملودی‌ها و پس‌زمینه‌های صوتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 23,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "به خاطر سپردن فوری ترانه‌ها، مضامین ملودیک و ریتم آهنگ‌ها تنها با چند بار شنیدن.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 24,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "تمایل ناخودآگاه به ضرب گرفتن با انگشتان، زمزمه ریتمیک نواها هنگام تفکر یا اجرای کارها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 25,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "واکنش دقیق به لایه‌های صوتی پنهان در زیست‌بوم نظیر طنین باران، نغمه باد و لحن کلامی دیگران.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 26,
+      "subscale": "میان‌فردی",
+      "text": "درک شهودی و دقیق حالات روحی، احساسات فروخورده و انگیزه‌های پنهان اطرافیان از رفتارشان.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 27,
+      "subscale": "میان‌فردی",
+      "text": "کسب نشاط ذهنی از کار در گروه‌های شلوغ و بازدهی بالاتر حین تبادل نظرات تیمی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 28,
+      "subscale": "میان‌فردی",
+      "text": "مراجعه مداوم هم‌قطاران، همکاران و آشنایان به عنوان سنگ صبور یا مشاور تعارضات فردی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 29,
+      "subscale": "میان‌فردی",
+      "text": "استعداد وساطت در تنش‌های گروهی و ایجاد نقطه اشتراک میان عقاید ناسازگار در جمع.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 30,
+      "subscale": "میان‌فردی",
+      "text": "سهولت در برقراری پیوندهای نوین انسانی، شبکه‌سازی سازنده و پایداری در رفاقت‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 31,
+      "subscale": "درون‌فردی",
+      "text": "شناخت دقیق و واقع‌بینانه از نقاط آسیب، مرزهای توانمندی و محرک‌های درونی خویش.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 32,
+      "subscale": "درون‌فردی",
+      "text": "مراقبت از فرصت‌های خلوت جهت واکاوی رفتارهای گذشته، تعمیق خودآگاهی و بازتنظیم اهداف.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 33,
+      "subscale": "درون‌فردی",
+      "text": "توانایی نام‌گذاری دقیق احساسات در لحظه بروز و تفکیک هیجانات درهم‌تنیده از یکدیگر.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 34,
+      "subscale": "درون‌فردی",
+      "text": "اتکا به انگیزه‌های درونی جهت دستیابی به مقاصد بدون وابستگی به تشویق‌های بیرونی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 35,
+      "subscale": "درون‌فردی",
+      "text": "نگاه نقادانه به عملکرد شخصی و استخراج بدون تعصب درس‌های تربیتی از شکست‌ها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 36,
+      "subscale": "طبیعت‌گرا",
+      "text": "تجربه احساس آرامش و بازیابی قوای روانی حین اقامت در زیست‌بوم‌های وحشی، جنگل و کوهستان.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 37,
+      "subscale": "طبیعت‌گرا",
+      "text": "رغبت نظری به طبقه‌بندی فلور گیاهی، راسته جانوران، پدیده‌های زمین‌شناختی و آب‌وهوایی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 38,
+      "subscale": "طبیعت‌گرا",
+      "text": "توجه به دگرگونی‌های اکوسیستم، واکنش زیستی گیاهان یا رفتارهای غریزی جانوران در فصول مختلف.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 39,
+      "subscale": "طبیعت‌گرا",
+      "text": "دغدغه‌مندی اصیل پیرامون حفاظت از حیات وحش، اصلاح پترن مصرف منابع و بازیافت پسماندها.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 40,
+      "subscale": "طبیعت‌گرا",
+      "text": "استعداد در نگهداری، پرورش و احیای رستنی‌ها و برقراری ارتباط با جانوران اهلی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 41,
+      "subscale": "هستی‌گرا",
+      "text": "درگیری فکری عمیق با مفاهیم چرایی زیست، ماهیت مرگ، مبدأ آفرینش و مرزهای جهان مادی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 42,
+      "subscale": "هستی‌گرا",
+      "text": "تلاش برای صورت‌بندی رخدادهای پیش‌پاافتاده روزمره در ساختار معنایی کلان حاکم بر هستی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 43,
+      "subscale": "هستی‌گرا",
+      "text": "اشتیاق به مطالعه فلسفه تاریخ، جهان‌بینی ادیان، عرفان و سیر تکوین تمدن‌ها در گذر اعصار.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 44,
+      "subscale": "هستی‌گرا",
+      "text": "درک حس تعالی و یگانگی با کلیت هستی و جستجوی مسئولیت فردی در کیهان.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 45,
+      "subscale": "هستی‌گرا",
+      "text": "ترجیح فعالیت‌هایی که دربردارنده خدمتی معنادار به ارتقای تجربه بشر باشند، فرای منافع مادی صرف.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 46,
+      "subscale": "کلامی–زبانی",
+      "text": "از نوشتن مقاله، وبلاگ، ایمیل‌های حرفه‌ای یا خاطرات روزانه لذت می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 47,
+      "subscale": "کلامی–زبانی",
+      "text": "هنگام گوش دادن به سخنرانی یا پادکست، مطالب را سریع‌تر از روش‌های دیگر یاد می‌گیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 48,
+      "subscale": "کلامی–زبانی",
+      "text": "در تعریف کردن داستان، لطیفه یا توضیح مفاهیم پیچیده با زبان ساده مهارت دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 49,
+      "subscale": "کلامی–زبانی",
+      "text": "به ریشه کلمات، مترادف‌ها و بازی‌های کلامی مانند جدول کلمات متقاطع علاقه‌مندم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 50,
+      "subscale": "کلامی–زبانی",
+      "text": "نقل‌قول‌ها، اشعار و جملات کلیدی کتاب‌ها به‌خوبی در ذهنم باقی می‌مانند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 51,
+      "subscale": "منطقی–ریاضی",
+      "text": "از بازی‌های استراتژیک مانند شطرنج، پازل‌های منطقی و اتاق فرار لذت می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 52,
+      "subscale": "منطقی–ریاضی",
+      "text": "وقتی مشکلی پیش می‌آید، فرضیه‌سازی می‌کنم و به‌صورت سیستماتیک علت آن را می‌یابم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 53,
+      "subscale": "منطقی–ریاضی",
+      "text": "درک نمودارهای آماری، احتمالات و نسبت‌های عددی برایم بسیار ساده است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 54,
+      "subscale": "منطقی–ریاضی",
+      "text": "دوست دارم عملکرد دستگاه‌ها، الگوریتم‌ها و قوانین علمی پشت پدیده‌ها را بفهمم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 55,
+      "subscale": "منطقی–ریاضی",
+      "text": "در استدلال‌های دیگران به‌سرعت مغالطه‌ها و تناقض‌های منطقی را تشخیص می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 56,
+      "subscale": "دیداری–فضایی",
+      "text": "در شهرهای جدید به‌راحتی جهت‌های جغرافیایی را تشخیص می‌دهم و گم نمی‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 57,
+      "subscale": "دیداری–فضایی",
+      "text": "از عکاسی، طراحی گرافیک، نقاشی یا چیدمان خلاقانه اشیا لذت می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 58,
+      "subscale": "دیداری–فضایی",
+      "text": "هنگام خواندن داستان، صحنه‌ها را مانند یک فیلم سینمایی در ذهنم می‌بینم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 59,
+      "subscale": "دیداری–فضایی",
+      "text": "سرهم کردن پازل‌های تصویری یا مبلمان بر اساس نقشه برایم بسیار آسان است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 60,
+      "subscale": "دیداری–فضایی",
+      "text": "چهره افراد را خیلی بهتر از اسم آن‌ها به خاطر می‌سپارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 61,
+      "subscale": "بدنی–جنبشی",
+      "text": "بهترین ایده‌ها زمانی به ذهنم می‌رسد که در حال پیاده‌روی، دویدن یا تحرک هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 62,
+      "subscale": "بدنی–جنبشی",
+      "text": "در کارهای ظریف دستی مانند تعمیرات، آشپزی، نقاشی یا نواختن ساز مهارت خوبی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 63,
+      "subscale": "بدنی–جنبشی",
+      "text": "از ورزش‌های گروهی، شنا، کوهنوردی یا هنرهای رزمی انرژی فوق‌العاده‌ای می‌گیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 64,
+      "subscale": "بدنی–جنبشی",
+      "text": "می‌توانم حرکات بدنی یا ادای دیگران را به‌خوبی تقلید و اجرا کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 65,
+      "subscale": "بدنی–جنبشی",
+      "text": "برای یادگیری یک نرم‌افزار یا دستگاه جدید، ترجیح می‌دهم خودم دکمه‌هایش را امتحان کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 66,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "نواختن یک ساز یا یادگیری تئوری موسیقی برایم بسیار جذاب است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 67,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "می‌توانم سازهای مختلف را در یک قطعه موسیقی ارکسترال از هم تفکیک کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 68,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "آهنگ‌ها و موسیقی‌ها خاطره‌ها و احساسات قدیمی را با وضوح بالا در ذهنم زنده می‌کنند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 69,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "در خواندن شعر یا متن، به آهنگ، وزن و ریتم جملات توجه ویژه‌ای دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 70,
+      "subscale": "موسیقایی–ریتمیک",
+      "text": "زندگی بدون موسیقی و صداهای دلنشین برایم بسیار کسل‌کننده و بی‌روح است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 71,
+      "subscale": "میان‌فردی",
+      "text": "در جمع‌های جدید به‌سرعت ارتباط می‌گیرم و احساس راحتی ایجاد می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 72,
+      "subscale": "میان‌فردی",
+      "text": "از تدریس، مربیگری و راهنمایی دیگران لذت زیادی می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 73,
+      "subscale": "میان‌فردی",
+      "text": "به‌خوبی می‌توانم تیمی از افراد با شخصیت‌های مختلف را هماهنگ و هدایت کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 74,
+      "subscale": "میان‌فردی",
+      "text": "در تشخیص اینکه چه کسی صادق است یا چه کسی چیزی را پنهان می‌کند، شهود قوی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 75,
+      "subscale": "میان‌فردی",
+      "text": "حضور در فعالیت‌های اجتماعی، انجمن‌ها و رویدادهای گروهی برایم اولویت دارد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 76,
+      "subscale": "درون‌فردی",
+      "text": "برای آینده خود چشم‌انداز و اهداف شخصی شفاف و مکتوب دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 77,
+      "subscale": "درون‌فردی",
+      "text": "در تصمیم‌گیری‌ها، استقلال فکری دارم و تحت تأثیر جو جمع قرار نمی‌گیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 78,
+      "subscale": "درون‌فردی",
+      "text": "علاقه‌مند به کتاب‌ها و کارگاه‌های خودشناسی، روان‌شناسی و توسعه فردی هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 79,
+      "subscale": "درون‌فردی",
+      "text": "به‌خوبی می‌دانم چه شرایطی باعث استرس من می‌شود و چگونه خودم را آرام کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 80,
+      "subscale": "درون‌فردی",
+      "text": "از کار کردن روی پروژه‌های مستقل که کنترل کامل آن دست خودم باشد لذت می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 81,
+      "subscale": "طبیعت‌گرا",
+      "text": "از مستندهای حیات‌وحش، جغرافیا، زمین‌شناسی و اکوسیستم‌های زمین لذت می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 82,
+      "subscale": "طبیعت‌گرا",
+      "text": "در دسته‌بندی کردن اشیا، سنگ‌ها، گیاهان یا پدیده‌های طبیعی دقت بالایی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 83,
+      "subscale": "طبیعت‌گرا",
+      "text": "تغییرات آب‌وهوایی، وضعیت آسمان و ابرها به‌طور طبیعی توجهم را جلب می‌کند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 84,
+      "subscale": "طبیعت‌گرا",
+      "text": "از کمپینگ، باغبانی، طبیعت‌گردی و دوری از فضای شهری احساس سرزندگی می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 85,
+      "subscale": "طبیعت‌گرا",
+      "text": "نسبت به آلودگی محیط زیست، انقراض گونه‌ها و گرمایش زمین حساسیت جدی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 86,
+      "subscale": "هستی‌گرا",
+      "text": "به پرسش‌هایی مثل «هدف از آفرینش چیست؟» و «پس از مرگ چه می‌شود؟» عمیقاً می‌اندیشم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 87,
+      "subscale": "هستی‌گرا",
+      "text": "مطالعه آثار فیلسوفان، عرفا و متفکران بزرگ تاریخ برایم بسیار الهام‌بخش است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 88,
+      "subscale": "هستی‌گرا",
+      "text": "در بحران‌های زندگی، به دنبال یافتن معنا و درس عمیق پشت اتفاقات می‌گردم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 89,
+      "subscale": "هستی‌گرا",
+      "text": "به ارزش‌های اخلاقی جهان‌شمول، عدالت و سرنوشت نوع بشر دغدغه جدی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 90,
+      "subscale": "هستی‌گرا",
+      "text": "لحظات سکوت و تأمل عمیق (مدیتیشن یا تفکر در آسمان شب) برایم بسیار ارزشمند است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    }
+  ],
+  "profiles": [
+    {
+      "domain": "کلامی–زبانی",
+      "learningStyle": "بحث‌های ساختاریافته، مطالعه فشرده، فیش‌برداری متنی",
+      "careers": "روزنامه‌نگاری تحقیقی، وکالت دعاوی، تدریس ادبیات، زبان‌شناسی"
+    },
+    {
+      "domain": "منطقی–ریاضی",
+      "learningStyle": "دیاگرام‌های علت و معلول، ساخت سناریوهای شرطی، آزمایش آماری",
+      "careers": "مهندسی الگوریتم، رمزنگاری، اقتصاد‌سنجی، مدیریت مالی کلان"
+    },
+    {
+      "domain": "دیداری–فضایی",
+      "learningStyle": "ساماندهی دیداری، مدل‌سازی سه‌بعدی، استفاده از رنگ‌آمیزی ساختاری",
+      "careers": "معماری، طراحی صنعتی، جراحی تخصصی، کارتون‌سازی و انیمیشن"
+    },
+    {
+      "domain": "بدنی–جنبشی",
+      "learningStyle": "آموزش شبیه‌سازی‌شده (Simulation)، دستکاری ابزار و بازی نقش",
+      "careers": "فیزیوتراپی، بازیگری فیزیکال، پرواز، ورزش حرفه‌ای"
+    },
+    {
+      "domain": "موسیقایی",
+      "learningStyle": "استفاده از ضرب‌آهنگ متوالی، ترانه‌سرایی آموزشی، موسیقی آرام‌بخش",
+      "careers": "آهنگسازی، مهندسی آکوستیک، تحلیل ارتعاشات، صداگذاری رسانه"
+    },
+    {
+      "domain": "میان‌فردی",
+      "learningStyle": "پروژه‌های مشارکتی، مطالعه گروهی و بازخورد ۳۶۰ درجه همتایان",
+      "careers": "مدیریت سرمایه انسانی، هدایت تشکل‌ها، میانجی‌گری سیاسی، روان‌درمانی"
+    },
+    {
+      "domain": "درون‌فردی",
+      "learningStyle": "یادداشت‌برداری روزانه (Journaling)، پروژه‌های متمرکز انفرادی",
+      "careers": "پژوهشگری علوم بنیادین، نویسندگی فلسفی، استراتژیست ارشد"
+    },
+    {
+      "domain": "طبیعت‌گرا",
+      "learningStyle": "فعالیت میدانی، ثبت مشاهدات تجربی زیست‌محیطی",
+      "careers": "اکولوژی، کشاورزی پیشرفته، مدیریت منابع آب، دامپزشکی حیات‌وحش"
+    },
+    {
+      "domain": "هستی‌گرا",
+      "learningStyle": "تحلیل تطبیقی متون کهن، مطالعه نظریه‌های فیزیک کوانتوم و متافیزیک",
+      "careers": "اخلاق پزشکی، استادی فلسفه و الهیات، مربی‌گری رهبری معنامحور"
+    }
+  ]
+}

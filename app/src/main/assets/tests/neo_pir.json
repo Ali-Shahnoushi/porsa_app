@@ -1,0 +1,663 @@
+{
+  "id": "neo_pir",
+  "title": "شخصیت‌شناسی پنج‌عاملی نئو (NEO PI-R)",
+  "questions": [
+    {
+      "id": 1,
+      "subscale": "N1: اضطراب",
+      "text": "به طور مکرر نگران رخ دادن رخدادهای ناگوار و تهدیدکننده در آینده هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 2,
+      "subscale": "N1: اضطراب",
+      "text": "در مواجهه با چالش‌های غیرمنتظره آرامشم را حفظ می‌کنم و کمتر مضطرب می‌شوم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 3,
+      "subscale": "N2: پرخاشگری/خصومت",
+      "text": "اگر رفتار اطرافیان دور از انصاف باشد، خشم شدید سرتاسر وجودم را می‌گیرد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 4,
+      "subscale": "N2: پرخاشگری/خصومت",
+      "text": "خونسرد هستم و حتی در مجادلات شدید رفتاری هم کلافه و برافروخته نمی‌شوم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 5,
+      "subscale": "N3: افسردگی",
+      "text": "گهگاه بدون ریشه‌یابی منطقی دچار رخوت، دل‌مردگی و حس پوچی می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 6,
+      "subscale": "N3: افسردگی",
+      "text": "از سازوکار زندگی‌ام راضی بوده و کمتر پیش می‌آید که حس بی‌پناهی یا یأس داشته باشم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 7,
+      "subscale": "N4: شرم اجتماعی",
+      "text": "رخ دادن خطاهای کوچک در حضور دیگران باعث شرمساری و عذاب شدید من می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 8,
+      "subscale": "N4: شرم اجتماعی",
+      "text": "در مجامع رسمی و در برابر اشخاص ناشناس به دور از خجالت رفتار می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 9,
+      "subscale": "N5: تکانشگری",
+      "text": "بازداری خود در برابر ولخرجی‌های بدون برنامه یا هوس‌های غذایی برایم دشوار است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 10,
+      "subscale": "N5: تکانشگری",
+      "text": "توان مهار امیال درونی ناگهانی را دارم و منافع درازمدت را فدای لذت آنی نمی‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 11,
+      "subscale": "N6: آسیب‌پذیری به استرس",
+      "text": "در بحران‌های سنگین کاری و احساسی به سرعت دستپاچه شده و احساس درماندگی می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 12,
+      "subscale": "N6: آسیب‌پذیری به استرس",
+      "text": "تحت فشارهای خردکننده قادر به جمع‌بندی موضوع، آرامش و اتخاذ تصمیم درست هستم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 13,
+      "subscale": "E1: صمیمیت",
+      "text": "به سرعت حس گرمی و صمیمیت را به معاشران تازه منتقل می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 14,
+      "subscale": "E1: صمیمیت",
+      "text": "در برقراری روابط احساسی رسمی برخورد می‌کنم و فاصله‌ام را با دیگران نگه می‌دارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 15,
+      "subscale": "E2: جمع‌گرایی",
+      "text": "حضور در جشن‌های بزرگ، سالن‌های پرجمعیت و نشست‌های شلوغ برایم نشاط‌آور است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 16,
+      "subscale": "E2: جمع‌گرایی",
+      "text": "سکون، پناه بردن به محیط‌های خلوت و انزوا را به ضیافت‌های اجتماعی ترجیح می‌دهم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 17,
+      "subscale": "E3: قاطعیت",
+      "text": "در تیم‌ها بدون رودربایستی رهبری جمع را عهده‌دار شده و نظراتم را اعلام می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 18,
+      "subscale": "E3: قاطعیت",
+      "text": "خوشحال می‌شوم هدایت کارها را به سایر اعضا بسپارم و نقشی پیرو در حاشیه داشته باشم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 19,
+      "subscale": "E4: پویایی/فعالیت",
+      "text": "برنامه‌ای شلوغ و سبکی پرجنب‌وجوش دارم و در کارهایم مدام در تکاپو هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 20,
+      "subscale": "E4: پویایی/فعالیت",
+      "text": "سبک زندگی بدون عجله و ملایم را بر تکاپوی خستگی‌ناپذیر کاری مرجح می‌دانم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 21,
+      "subscale": "E5: هیجان‌خواهی",
+      "text": "تمایل به تجارب پرخطر، تفریحات ماجراجویانه و محیط‌های پرشور دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 22,
+      "subscale": "E5: هیجان‌خواهی",
+      "text": "از فضاهای پرریسک و ورزش‌های حادثه‌آفرین دوری می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 23,
+      "subscale": "E6: عواطف مثبت",
+      "text": "اغلب روحیه‌ای گشاده‌رو و خندان داشته و خوش‌بینی به رفتارهایم غلبه دارد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 24,
+      "subscale": "E6: عواطف مثبت",
+      "text": "به ندرت هیجان‌زده می‌شوم و شوخ‌طبعی مفرط جایی در تعاملاتم ندارد.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 25,
+      "subscale": "O1: رویاپردازی/تخیل",
+      "text": "تخیلی قوی دارم و زمان قابل توجهی را به پرواز ذهن در ایده‌های غریب اختصاص می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 26,
+      "subscale": "O1: رویاپردازی/تخیل",
+      "text": "رؤیاپردازی را عبث دانسته و توجهم را فقط به داده‌های ملموس معطوف می‌دارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 27,
+      "subscale": "O2: زیبایی‌پسندی",
+      "text": "تماشای شاهکارهای تجسمی، ابنیه تاریخی یا نوای موسیقی اصیل عمیقاً مرا منقلب می‌کند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 28,
+      "subscale": "O2: زیبایی‌پسندی",
+      "text": "درک چندانی از هنرهای مدرن انتزاعی یا اشعار سمبلیک ندارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 29,
+      "subscale": "O3: عمق احساسات",
+      "text": "حالات و فراز و فرودهای عاطفی را با عمق، غلظت و ظرافت بالا تجربه می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 30,
+      "subscale": "O3: عمق احساسات",
+      "text": "احساسات نقشی تعیین‌کننده در من نداشته و برخوردی خنثی و عقلانی با وقایع دارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 31,
+      "subscale": "O4: کنش‌ورزی نوگرایانه",
+      "text": "تغییر مسیرهای تردد، تست غذاهای بیگانه و آزمودن شیوه‌های نو برایم دلپذیر است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 32,
+      "subscale": "O4: کنش‌ورزی نوگرایانه",
+      "text": "به تکرار آداب همیشگی و روتین‌های روزمره‌ام دلبستگی دارم و مایل به تغییر نیستم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 33,
+      "subscale": "O5: اندیشه‌ورزی",
+      "text": "کنکاش در استدلال‌های غامض فلسفی، انتزاعی و تئوری‌های نوین را دوست دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 34,
+      "subscale": "O5: اندیشه‌ورزی",
+      "text": "درگیری با تئوری‌های انتزاعی را ملال‌آور دانسته و از آن‌ها حذر می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 35,
+      "subscale": "O6: ارزش‌های بازنگرانه",
+      "text": "قوانین و باورهای مدنی را مطلق ندانسته و بازنگری در آنها را ضروری می‌بینم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 36,
+      "subscale": "O6: ارزش‌های بازنگرانه",
+      "text": "التزام بی چون‌وچرا به رسوم و سنن پیشینیان را یگانه مسیر درست می‌دانم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 37,
+      "subscale": "A1: اعتماد به نوع بشر",
+      "text": "فرض نخستین من این است که انسان‌ها دارای حُسن نیت، راستی و شایسته اعتمادند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 38,
+      "subscale": "A1: اعتماد به نوع بشر",
+      "text": "نسبت به انگیزه‌های افراد بدبین بوده و احتمال می‌دهم در پی سوءاستفاده باشند.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 39,
+      "subscale": "A2: صراحت و پیوستگی",
+      "text": "در تعاملاتم شفاف و صادق بوده و از رفتارهای فریبنده و دوگانه بیزارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 40,
+      "subscale": "A2: صراحت و پیوستگی",
+      "text": "فریب مصلحتی و ظاهرسازی را ابزاری کارآمد جهت حفظ منافع می‌دانم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 41,
+      "subscale": "A3: دگرخواهی عملی",
+      "text": "یاری‌رساندن به نیازمندان بدون چشم‌داشت، به من احساس آرامش اصیل می‌بخشد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 42,
+      "subscale": "A3: دگرخواهی عملی",
+      "text": "پرداختن به اولویت‌ها و منافع شخصی‌ام را بر حل بحران‌های دیگران مقدم می‌دانم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 43,
+      "subscale": "A4: سازگاری در تعارض",
+      "text": "در مناقشات به دنبال راه‌حل‌های مصالحه‌آمیز بوده و سریعاً گذشت می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 44,
+      "subscale": "A4: سازگاری در تعارض",
+      "text": "در اختلافات بر مواضعم سرسختانه پافشاری کرده و حاضر به کوتاه آمدن نیستم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 45,
+      "subscale": "A5: تواضع رفتاری",
+      "text": "موفقیت‌هایم را نتیجه شانس یا تلاش همگانی دانسته و از فخرفروشی پرهیز دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 46,
+      "subscale": "A5: تواضع رفتاری",
+      "text": "در مقایسه با سایرین استعدادهای برتر داشته و دلیلی بر پنهان ساختن این برتری نمی‌بینم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 47,
+      "subscale": "A6: رقت قلب و همدردی",
+      "text": "مشاهده آلام و اندوه انسان‌ها سریعاً دلم را به درد آورده و همدردی‌ام را برمی‌انگیزد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 48,
+      "subscale": "A6: رقت قلب و همدردی",
+      "text": "در قضاوت‌ها باید بر پایه قانون عمل کرد و نباید عواطف و دلسوزی را دخالت داد.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 49,
+      "subscale": "C1: کفایت و صلاحیت",
+      "text": "در حل امور محوله خود را توانمند، ماهر، مسلط و کارآمد احساس می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 50,
+      "subscale": "C1: کفایت و صلاحیت",
+      "text": "برای قبول مسئولیت‌های بزرگ احساس آمادگی و خودکارآمدی کافی ندارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 51,
+      "subscale": "C2: نظم و سامان‌دهی",
+      "text": "همواره محیط زندگی و کارم تمیز و طبق ساختار از پیش‌تعیین‌شده اداره می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 52,
+      "subscale": "C2: نظم و سامان‌دهی",
+      "text": "وسایل و مستنداتم پراکنده بوده و تمایل چندانی به اجرای نظم سخت‌گیرانه ندارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 53,
+      "subscale": "C3: وظیفه‌شناسی اخلاقی",
+      "text": "تعهدات اخلاقی و مفاد قراردادهایم را تحت هر شرایطی به دقت ایفا می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 54,
+      "subscale": "C3: وظیفه‌شناسی اخلاقی",
+      "text": "گهگاه برای فرار از زحمت، وظایفم را نیمه‌کاره رها کرده یا تعهداتم را نادیده می‌گیرم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 55,
+      "subscale": "C4: انگیزه پیشرفت",
+      "text": "مقاصد بالایی برای خود تعیین کرده و برای موفقیت حرفه‌ای تلاش مضاعف دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 56,
+      "subscale": "C4: انگیزه پیشرفت",
+      "text": "به سطح متوسطی از موفقیت شغلی قانع بوده و میلی به ارتقای مستمر جایگاهم ندارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 57,
+      "subscale": "C5: انضباط فردی",
+      "text": "وظایف دشوار را به سرعت آغاز کرده و علی‌رغم خستگی تا اتمام ادامه می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 58,
+      "subscale": "C5: انضباط فردی",
+      "text": "سستی در آغاز امور و اهمال‌کاری (Procrastination) از عادات شایع من است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 59,
+      "subscale": "C6: سنجیدگی و حزم",
+      "text": "قبل از هر اقدامی، ابعاد و نتایج آن را تحلیل می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 60,
+      "subscale": "C6: سنجیدگی و حزم",
+      "text": "فردی عملگرا بدون پیش‌بینی هستم و عواقب رفتارهایم را به بعد واگذار می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 61,
+      "subscale": "N1: اضطراب",
+      "text": "اغلب تنش و دلشوره بی‌دلیلی در طول روز احساس می‌کنم که آرامشم را برهم می‌زند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 62,
+      "subscale": "N2: پرخاشگری/خصومت",
+      "text": "وقتی کسی سد راهم می‌شود یا بی‌نظمی می‌کند، به‌سختی جلوی عصبانیتم را می‌گیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 63,
+      "subscale": "N3: افسردگی",
+      "text": "در مواجهه با ناکامی‌ها به‌سرعت دچار احساس ناامیدی و بی‌انگیزگی می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 64,
+      "subscale": "N4: شرم اجتماعی",
+      "text": "اگر متوجه شوم دیگران به من نگاه می‌کنند، احساس معذب بودن و دستپاچگی می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 65,
+      "subscale": "N5: تکانشگری",
+      "text": "هنگام ناراحتی یا استرس، تمایل دارم با پرخوری یا خرید بی‌برنامه خودم را آرام کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 66,
+      "subscale": "N6: آسیب‌پذیری به استرس",
+      "text": "وقتی چند کار مهم هم‌زمان روی هم انباشته می‌شود، احساس ناتوانی و سردرگمی می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 67,
+      "subscale": "E1: صمیمیت",
+      "text": "به‌راحتی می‌توانم با افراد مختلف پیوند عاطفی گرم و دوستانه برقرار کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 68,
+      "subscale": "E2: جمع‌گرایی",
+      "text": "از بودن در میان جمعیت و فعالیت‌های گروهی انرژی فوق‌العاده‌ای می‌گیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 69,
+      "subscale": "E3: قاطعیت",
+      "text": "در مذاکرات و جلسات به‌راحتی نفوذ کلام دارم و دیگران را با خود همراه می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 70,
+      "subscale": "E4: پویایی/فعالیت",
+      "text": "معمولاً سریع‌تر از دیگران کارها را انجام می‌دهم و بیکار نشستن برایم سخت است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 71,
+      "subscale": "E5: هیجان‌خواهی",
+      "text": "از سفرهای ماجراجویانه، سرعت و تجربه‌های پرآدرنالین لذت زیادی می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 72,
+      "subscale": "E6: عواطف مثبت",
+      "text": "بیشتر اوقات احساس سرزندگی، نشاط و اشتیاق نسبت به آینده دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 73,
+      "subscale": "O1: رویاپردازی/تخیل",
+      "text": "از خلق داستان‌ها، سناریوها و جهان‌های تخیلی در ذهنم لذت می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 74,
+      "subscale": "O2: زیبایی‌پسندی",
+      "text": "هنگام شنیدن یک قطعه موسیقی عمیق یا دیدن یک اثر هنری ممکن است اشک شوق بریزم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 75,
+      "subscale": "O3: عمق احساسات",
+      "text": "درک ظریف هیجانات انسانی برایم بخش مهمی از زیبایی زندگی است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 76,
+      "subscale": "O4: کنش‌ورزی نوگرایانه",
+      "text": "از یادگیری سرگرمی‌های کاملاً جدید و تغییر دادن روال‌های تکراری استقبال می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 77,
+      "subscale": "O5: اندیشه‌ورزی",
+      "text": "حل معماهای فکری، خواندن فلسفه و بررسی نظریه‌های نوین علمی مرا سر ذوق می‌آورد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 78,
+      "subscale": "O6: ارزش‌های بازنگرانه",
+      "text": "معتقدم گفت‌وگوی آزاد با افراد دارای عقاید متفاوت باعث رشد فکری جامعه می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 79,
+      "subscale": "A1: اعتماد به نوع بشر",
+      "text": "وقتی کسی قولی می‌دهد، فرض را بر صداقت او می‌گذارم مگر خلافش ثابت شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 80,
+      "subscale": "A2: صراحت و پیوستگی",
+      "text": "ترجیح می‌دهم شکست بخورم اما دست به فریبکاری یا دستکاری دیگران نزنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 81,
+      "subscale": "A3: دگرخواهی عملی",
+      "text": "از وقت گذاشتن برای کمک به همکاران، دوستان یا افراد نیازمند احساس رضایت می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 82,
+      "subscale": "A4: سازگاری در تعارض",
+      "text": "برای حفظ آرامش جمع، ترجیح می‌دهم به‌جای لجبازی، راه میانه را انتخاب کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 83,
+      "subscale": "A5: تواضع رفتاری",
+      "text": "دوست ندارم درباره موفقیت‌ها یا دارایی‌هایم در جمع تعریف و خودستایی کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 84,
+      "subscale": "A6: رقت قلب و همدردی",
+      "text": "معتقدم جامعه باید بیشترین حمایت را از اقشار آسیب‌پذیر و نیازمند به عمل آورد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 85,
+      "subscale": "C1: کفایت و صلاحیت",
+      "text": "معمولاً به توانایی خودم در حل مسائل پیچیده و تصمیم‌گیری درست اطمینان دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 86,
+      "subscale": "C2: نظم و سامان‌دهی",
+      "text": "فایل‌ها، تقویم و وسایل شخصی‌ام را به‌صورت منظم و طبقه‌بندی‌شده نگه می‌دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 87,
+      "subscale": "C3: وظیفه‌شناسی اخلاقی",
+      "text": "حتی زمانی که کسی ناظر بر کارم نیست، کار را با نهایت دقت و وجدان انجام می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 88,
+      "subscale": "C4: انگیزه پیشرفت",
+      "text": "استانداردهای بالایی برای کیفیت کارم دارم و مدام به دنبال ارتقای مهارتم هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 89,
+      "subscale": "C5: انضباط فردی",
+      "text": "می‌توانم حتی در زمان بی‌حوصلگی، خودم را ملزم به انجام برنامه روزانه کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 90,
+      "subscale": "C6: سنجیدگی و حزم",
+      "text": "قبل از امضای قرارداد یا پذیرش تعهد جدید، تمام جزئیات و ریسک‌ها را بررسی می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    }
+  ],
+  "levels": [
+    {
+      "tRange": "کمتر از ۳۵",
+      "category": "فوق‌العاده پایین",
+      "strategy": "نیازمند مداخله و بررسی احتمال رفتارهای جبرانی افراطی در قطب مقابل"
+    },
+    {
+      "tRange": "۳۵ تا ۴۴",
+      "category": "پایین",
+      "strategy": "لزوم به‌کارگیری تمرین‌های توسعه‌ای در حوزه مهارت‌های ارتباطی و رفتاری"
+    },
+    {
+      "tRange": "۴۵ تا ۵۵",
+      "category": "میانگین بهنجار",
+      "strategy": "سازگاری متوازن با بسترهای متنوع محیطی و ثبات رفتاری"
+    },
+    {
+      "tRange": "۵۶ تا ۶۵",
+      "category": "بالا",
+      "strategy": "توانمندی و اتکای فرد بر خصلت‌های این بعد در محیط کار و تعاملات"
+    },
+    {
+      "tRange": "بیش از ۶۵",
+      "category": "فوق‌العاده بالا",
+      "strategy": "بررسی احتمال رفتارهای افراطی (نظیر کمال‌گرایی وسواس‌گونه در C یا انزوا در N)"
+    }
+  ]
+}

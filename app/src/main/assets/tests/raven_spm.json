@@ -1,0 +1,254 @@
+{
+  "id": "raven_spm",
+  "title": "تست هوش استاندارد ریون (SPM)",
+  "timeLimitSeconds": 1500,
+  "questions": [
+    {
+      "id": 1,
+      "set": "A",
+      "imageAsset": "images/raven/spm_01.png",
+      "correctOption": "F",
+      "logicExplanation": "سری A (تداوم الگوی پیوسته): تکرار یکنواخت بافت خطوط موازی در کل ماتریس."
+    },
+    {
+      "id": 2,
+      "set": "A",
+      "imageAsset": "images/raven/spm_02.png",
+      "correctOption": "B",
+      "logicExplanation": "سری A (تداوم الگوی پیوسته): تکرار یکنواخت بافت خطوط موازی در کل ماتریس."
+    },
+    {
+      "id": 3,
+      "set": "A",
+      "imageAsset": "images/raven/spm_03.png",
+      "correctOption": "F",
+      "logicExplanation": "سری A (تداوم الگوی پیوسته): تکرار یکنواخت بافت خطوط موازی در کل ماتریس."
+    },
+    {
+      "id": 4,
+      "set": "A",
+      "imageAsset": "images/raven/spm_04.png",
+      "correctOption": "C",
+      "logicExplanation": "سری A (ثبات هندسی): تطابق دقیق شکل و بافت با تمام خانه‌های ماتریس."
+    },
+    {
+      "id": 5,
+      "set": "A",
+      "imageAsset": "images/raven/spm_05.png",
+      "correctOption": "D",
+      "logicExplanation": "سری A (ثبات هندسی): تطابق دقیق شکل و بافت با تمام خانه‌های ماتریس."
+    },
+    {
+      "id": 6,
+      "set": "A",
+      "imageAsset": "images/raven/spm_06.png",
+      "correctOption": "E",
+      "logicExplanation": "سری A (ثبات هندسی): تطابق دقیق شکل و بافت با تمام خانه‌های ماتریس."
+    },
+    {
+      "id": 7,
+      "set": "B",
+      "imageAsset": "images/raven/spm_07.png",
+      "correctOption": "A",
+      "logicExplanation": "سری B (قیاس ادراکی): حفظ نوع شکل در سطر و اعمال الگوی رنگ/تودوزی ستون سوم."
+    },
+    {
+      "id": 8,
+      "set": "B",
+      "imageAsset": "images/raven/spm_08.png",
+      "correctOption": "C",
+      "logicExplanation": "سری B (قیاس ادراکی): حفظ نوع شکل در سطر و اعمال الگوی رنگ/تودوزی ستون سوم."
+    },
+    {
+      "id": 9,
+      "set": "B",
+      "imageAsset": "images/raven/spm_09.png",
+      "correctOption": "A",
+      "logicExplanation": "سری B (قیاس ادراکی): حفظ نوع شکل در سطر و اعمال الگوی رنگ/تودوزی ستون سوم."
+    },
+    {
+      "id": 10,
+      "set": "B",
+      "imageAsset": "images/raven/spm_10.png",
+      "correctOption": "D",
+      "logicExplanation": "سری B (قیاس ادراکی): حفظ نوع شکل در سطر و اعمال الگوی رنگ/تودوزی ستون سوم."
+    },
+    {
+      "id": 11,
+      "set": "B",
+      "imageAsset": "images/raven/spm_11.png",
+      "correctOption": "E",
+      "logicExplanation": "سری B (قیاس ادراکی): حفظ نوع شکل در سطر و اعمال الگوی رنگ/تودوزی ستون سوم."
+    },
+    {
+      "id": 12,
+      "set": "B",
+      "imageAsset": "images/raven/spm_12.png",
+      "correctOption": "E",
+      "logicExplanation": "سری B (قیاس ادراکی): حفظ نوع شکل در سطر و اعمال الگوی رنگ/تودوزی ستون سوم."
+    },
+    {
+      "id": 13,
+      "set": "C",
+      "imageAsset": "images/raven/spm_13.png",
+      "correctOption": "A",
+      "logicExplanation": "سری C (تغییر تدریجی کمی): افزایش +۱ نقطه در هر سطر و ستون ← ۵ نقطه."
+    },
+    {
+      "id": 14,
+      "set": "C",
+      "imageAsset": "images/raven/spm_14.png",
+      "correctOption": "C",
+      "logicExplanation": "سری C (تغییر تدریجی زاویه‌ای): چرخش ۴۵ درجه در سطر و ستون ← زاویه 240 درجه."
+    },
+    {
+      "id": 15,
+      "set": "C",
+      "imageAsset": "images/raven/spm_15.png",
+      "correctOption": "F",
+      "logicExplanation": "سری C (تغییر تدریجی کمی): افزایش +۱ نقطه در هر سطر و ستون ← ۵ نقطه."
+    },
+    {
+      "id": 16,
+      "set": "C",
+      "imageAsset": "images/raven/spm_16.png",
+      "correctOption": "F",
+      "logicExplanation": "سری C (تغییر تدریجی زاویه‌ای): چرخش ۴۵ درجه در سطر و ستون ← زاویه 300 درجه."
+    },
+    {
+      "id": 17,
+      "set": "C",
+      "imageAsset": "images/raven/spm_17.png",
+      "correctOption": "A",
+      "logicExplanation": "سری C (تغییر تدریجی کمی): افزایش +۱ نقطه در هر سطر و ستون ← ۵ نقطه."
+    },
+    {
+      "id": 18,
+      "set": "C",
+      "imageAsset": "images/raven/spm_18.png",
+      "correctOption": "D",
+      "logicExplanation": "سری C (تغییر تدریجی زاویه‌ای): چرخش ۴۵ درجه در سطر و ستون ← زاویه 0 درجه."
+    },
+    {
+      "id": 19,
+      "set": "D",
+      "imageAsset": "images/raven/spm_19.png",
+      "correctOption": "C",
+      "logicExplanation": "سری D (جایگشت چرخشی / مربع لاتین): هر ۳ شکل دقیقاً یک‌بار در هر سطر و ستون تکرار می‌شود."
+    },
+    {
+      "id": 20,
+      "set": "D",
+      "imageAsset": "images/raven/spm_20.png",
+      "correctOption": "E",
+      "logicExplanation": "سری D (جایگشت چرخشی / مربع لاتین): هر ۳ شکل دقیقاً یک‌بار در هر سطر و ستون تکرار می‌شود."
+    },
+    {
+      "id": 21,
+      "set": "D",
+      "imageAsset": "images/raven/spm_21.png",
+      "correctOption": "C",
+      "logicExplanation": "سری D (جایگشت چرخشی / مربع لاتین): هر ۳ شکل دقیقاً یک‌بار در هر سطر و ستون تکرار می‌شود."
+    },
+    {
+      "id": 22,
+      "set": "D",
+      "imageAsset": "images/raven/spm_22.png",
+      "correctOption": "A",
+      "logicExplanation": "سری D (جایگشت چرخشی / مربع لاتین): هر ۳ شکل دقیقاً یک‌بار در هر سطر و ستون تکرار می‌شود."
+    },
+    {
+      "id": 23,
+      "set": "D",
+      "imageAsset": "images/raven/spm_23.png",
+      "correctOption": "B",
+      "logicExplanation": "سری D (جایگشت چرخشی / مربع لاتین): هر ۳ شکل دقیقاً یک‌بار در هر سطر و ستون تکرار می‌شود."
+    },
+    {
+      "id": 24,
+      "set": "D",
+      "imageAsset": "images/raven/spm_24.png",
+      "correctOption": "C",
+      "logicExplanation": "سری D (جایگشت چرخشی / مربع لاتین): هر ۳ شکل دقیقاً یک‌بار در هر سطر و ستون تکرار می‌شود."
+    },
+    {
+      "id": 25,
+      "set": "E",
+      "imageAsset": "images/raven/spm_25.png",
+      "correctOption": "F",
+      "logicExplanation": "سری E (تجزیه انتزاعی / تفریق منطقی XOR): حذف خطوط مشترک ستون ۱ و ۲ برای تولید ستون ۳."
+    },
+    {
+      "id": 26,
+      "set": "E",
+      "imageAsset": "images/raven/spm_26.png",
+      "correctOption": "B",
+      "logicExplanation": "سری E (تجزیه انتزاعی / تفریق منطقی XOR): حذف خطوط مشترک ستون ۱ و ۲ برای تولید ستون ۳."
+    },
+    {
+      "id": 27,
+      "set": "E",
+      "imageAsset": "images/raven/spm_27.png",
+      "correctOption": "A",
+      "logicExplanation": "سری E (تجزیه انتزاعی / تفریق منطقی XOR): حذف خطوط مشترک ستون ۱ و ۲ برای تولید ستون ۳."
+    },
+    {
+      "id": 28,
+      "set": "E",
+      "imageAsset": "images/raven/spm_28.png",
+      "correctOption": "E",
+      "logicExplanation": "سری E (تجزیه انتزاعی / تفریق منطقی XOR): حذف خطوط مشترک ستون ۱ و ۲ برای تولید ستون ۳."
+    },
+    {
+      "id": 29,
+      "set": "E",
+      "imageAsset": "images/raven/spm_29.png",
+      "correctOption": "C",
+      "logicExplanation": "سری E (تجزیه انتزاعی / تفریق منطقی XOR): حذف خطوط مشترک ستون ۱ و ۲ برای تولید ستون ۳."
+    },
+    {
+      "id": 30,
+      "set": "E",
+      "imageAsset": "images/raven/spm_30.png",
+      "correctOption": "E",
+      "logicExplanation": "سری E (تجزیه انتزاعی / تفریق منطقی XOR): حذف خطوط مشترک ستون ۱ و ۲ برای تولید ستون ۳."
+    }
+  ],
+  "norms": [
+    {
+      "raw60Range": "۵۶ تا ۶۰",
+      "percentile": "صدک ۹۵ به بالا",
+      "grade": "درجه I (نابغه / برتر)",
+      "iqRange": "۱۲۵ تا ۱۳۵ به بالا",
+      "interpretation": "استدلال ادراکی عالی و توانایی کشف الگوهای چندلایه"
+    },
+    {
+      "raw60Range": "۵۰ تا ۵۵",
+      "percentile": "صدک ۷۵ تا ۹۴",
+      "grade": "درجه II (بالاتر از متوسط)",
+      "iqRange": "۱۱۰ تا ۱۲۴",
+      "interpretation": "تفکر تحلیلی قوی و سرعت بالا در تصمیم‌گیری‌های پیچیده"
+    },
+    {
+      "raw60Range": "۳۹ تا ۴۹",
+      "percentile": "صدک ۲۵ تا ۷۴",
+      "grade": "درجه III (متوسط نرمال)",
+      "iqRange": "۹۰ تا ۱۰۹",
+      "interpretation": "عملکرد شناختی استاندارد در هدایت امور و یادگیری روزمره"
+    },
+    {
+      "raw60Range": "۳۰ تا ۳۸",
+      "percentile": "صدک ۶ تا ۲۴",
+      "grade": "درجه IV (پایین‌تر از میانگین)",
+      "iqRange": "۷۵ تا ۸۹",
+      "interpretation": "نیاز به آموزش‌های عینی و شکستن مسائل به بخش‌های مجزا"
+    },
+    {
+      "raw60Range": "کمتر از ۳۰",
+      "percentile": "صدک ۵ و کمتر",
+      "grade": "درجه V (نقص در استدلال)",
+      "iqRange": "کمتر از ۷۵",
+      "interpretation": "نیازمند ارزیابی بالینی با آزمون‌های جامع مانند مقیاس وکسلر"
+    }
+  ]
+}

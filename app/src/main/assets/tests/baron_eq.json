@@ -1,0 +1,665 @@
+{
+  "id": "baron_eq",
+  "title": "آزمون هوش هیجانی بارآن (Bar-On EQ-i)",
+  "mean": 316.0,
+  "stdDev": 44.0,
+  "questions": [
+    {
+      "id": 1,
+      "subscale": "خودآگاهی هیجانی",
+      "text": "در جریان تنش‌ها علت شکل‌گیری حالات حسی خود را می‌دانم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 2,
+      "subscale": "خودآگاهی هیجانی",
+      "text": "نام‌گذاری دقیق احساسات حاکم بر درونم برای من دشوار است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 3,
+      "subscale": "خودآگاهی هیجانی",
+      "text": "اثرگذاری احساساتم بر لحن و تصمیم‌های اتخاذی‌ام را رصد می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 4,
+      "subscale": "ابراز وجود (قاطعیت)",
+      "text": "اگر دیدگاهی بر خلاف جمع داشته باشم، بدون توهین آن را بیان می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 5,
+      "subscale": "ابراز وجود (قاطعیت)",
+      "text": "هنگام تضییع حقوقم مهر سکوت می‌زنم و قدرت دفاع از خود را ندارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 6,
+      "subscale": "ابراز وجود (قاطعیت)",
+      "text": "در برابر درخواست‌های غیرمنطقی بدون احساس عذاب وجدان «نه» می‌گویم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 7,
+      "subscale": "احترام به خود",
+      "text": "با وجود معایب و شکست‌های گذشته، خود را ارزشمند و محترم می‌شمارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 8,
+      "subscale": "احترام به خود",
+      "text": "حس حقارت و ناکافی بودن سرتاسر وجودم را در قیاس با دیگران پر می‌کند.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 9,
+      "subscale": "احترام به خود",
+      "text": "به توانمندی‌های بالقوه‌ام جهت غلبه بر مصائب ایمان دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 10,
+      "subscale": "خودشکوفایی",
+      "text": "در زندگی مسیری تکاملی برای دستیابی به حداکثر استعدادهایم ترسیم کرده‌ام.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 11,
+      "subscale": "خودشکوفایی",
+      "text": "احساس می‌کنم اهداف غایی‌ام از دست رفته و دچار روزمرگی شده‌ام.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 12,
+      "subscale": "خودشکوفایی",
+      "text": "آموختن مهارت‌های تازه و پیگیری علایق اصیل به من نشاط می‌بخشد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 13,
+      "subscale": "استقلال رأی",
+      "text": "پس از اخذ نظرات ناصحان، در تصمیم‌گیری‌ها به خود متکی هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 14,
+      "subscale": "استقلال رأی",
+      "text": "در انجام ساده‌ترین امور متکی به تایید، هدایت و اجازه اطرافیان هستم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 15,
+      "subscale": "استقلال رأی",
+      "text": "پایداری عاطفی مناسبی در غیاب حمایت‌های بیرونی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 16,
+      "subscale": "همدلی",
+      "text": "به خوبی می‌توانم دنیا را از دریچه چشم طرف مقابل نگریسته و درکش کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 17,
+      "subscale": "همدلی",
+      "text": "درک علل دلخوری دیگران در صورتی که شفاف نگویند برایم دشوار است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 18,
+      "subscale": "همدلی",
+      "text": "به بار عاطفی کلمات در مکالمات حساس توجه می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 19,
+      "subscale": "مسئولیت‌پذیری",
+      "text": "نفع پایدار تیم، خانواده و همشهریان را در تصمیماتم لحاظ می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 20,
+      "subscale": "مسئولیت‌پذیری",
+      "text": "رعایت قوانین جمعی را مادامی که متضمن منافع شخصی نباشد عبث می‌دانم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 21,
+      "subscale": "مسئولیت‌پذیری",
+      "text": "با وفاداری به عهد، سهم خود را در پروژه‌های مشارکتی ایفا می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 22,
+      "subscale": "روابط بین‌فردی",
+      "text": "دارای مهارت کافی در پایه‌گذاری رفاقت‌های دیرپا، دوسویه و عمیق هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 23,
+      "subscale": "روابط بین‌فردی",
+      "text": "در حفظ پیوندهای عاطفی نزدیک همواره دچار سوءتفاهم و تنش می‌گردم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 24,
+      "subscale": "روابط بین‌فردی",
+      "text": "همنشینان در تبادلات تعاملی با من احساس امنیت و اعتبار می‌کنند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 25,
+      "subscale": "واقع‌گرایی",
+      "text": "قادر به تفکیک رخدادهای انضمامی بیرونی از ترس‌های غیرواقعی درونم هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 26,
+      "subscale": "واقع‌گرایی",
+      "text": "در حین عصبانیت وقایع را بیش از اندازه در ذهنم بزرگ‌نمایی می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 27,
+      "subscale": "واقع‌گرایی",
+      "text": "بدون عینک تعصب و خودفریبی به تحلیل حقایق می‌پردازم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 28,
+      "subscale": "انعطاف‌پذیری",
+      "text": "با دگرگونی شرایط، روش‌ها و تدابیر فکری‌ام را تطبیق می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 29,
+      "subscale": "انعطاف‌پذیری",
+      "text": "اصلاح شیوه‌های عملکردی گذشته برایم دشوار و اضطراب‌آور است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 30,
+      "subscale": "انعطاف‌پذیری",
+      "text": "در صورت عدم اثربخشی یک راه‌حل، استراتژی‌ام را تغییر می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 31,
+      "subscale": "حل مسئله",
+      "text": "هنگام بروز بن‌بست، ابتدا بر احساسات غلبه کرده و گزینه‌ها را می‌سنجم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 32,
+      "subscale": "حل مسئله",
+      "text": "با هجوم دشواری‌ها دچار بهت و فلج تحلیلی شده و فرار می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 33,
+      "subscale": "حل مسئله",
+      "text": "پس از گزینش راهبرد، برنامه اقدام را با انضباط اجرا می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 34,
+      "subscale": "تحمل فشار روانی",
+      "text": "در کوران مصائب با کنترل درونی مانع از سقوط روانی خود می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 35,
+      "subscale": "تحمل فشار روانی",
+      "text": "کوچک‌ترین تعارض یا شوک ناگهانی به سرعت تعادل روانی‌ام را به هم می‌ریزد.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 36,
+      "subscale": "تحمل فشار روانی",
+      "text": "از ابزارهای سازنده مانند استراحت منظم و تنفس برای کاهش استرس استفاده می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 37,
+      "subscale": "کنترل تکانه",
+      "text": "حین اوج‌گیری خشم، مکث کرده و واکنش‌های فوری‌ام را به تعویق می‌اندازم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 38,
+      "subscale": "کنترل تکانه",
+      "text": "غالباً شتاب‌زده تصمیم می‌گیرم و بلافاصله دچار پشیمانی می‌شوم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 39,
+      "subscale": "کنترل تکانه",
+      "text": "شکیبایی در برابر تأخیر در پاداش را در کارهایم تمرین کرده‌ام.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 40,
+      "subscale": "خوش‌بینی",
+      "text": "در تاریک‌ترین روزها امید به یافتن راه خروج را از دست نمی‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 41,
+      "subscale": "خوش‌بینی",
+      "text": "تمایل دارم بدترین سناریوی محتمل را در هر کاری پیش‌بینی کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 42,
+      "subscale": "خوش‌بینی",
+      "text": "موانع را درس‌های گذرا برای توانمندسازی می‌بینم نه نشانه بی‌کفایتی.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 43,
+      "subscale": "شادکامی",
+      "text": "از تجارب زندگی روزمره لذت برده و نشاط درونی دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 44,
+      "subscale": "شادکامی",
+      "text": "بیشتر ایام هفته را با احساس کرختی، بی‌حوصلگی و آزردگی طی می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 45,
+      "subscale": "شادکامی",
+      "text": "قادر به ایجاد فضای شادی‌آفرین برای خود و همراهانم هستم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 46,
+      "subscale": "خودآگاهی هیجانی",
+      "text": "به‌خوبی متوجه تغییرات ظریف در حالت روحی و بدنی خودم هنگام استرس می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 47,
+      "subscale": "خودآگاهی هیجانی",
+      "text": "بسیاری از اوقات بعد از اینکه واکنشی نشان دادم تازه می‌فهمم چه احساسی داشتم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 48,
+      "subscale": "خودآگاهی هیجانی",
+      "text": "می‌توانم تفاوت بین خشم، ترس، ناامیدی و خستگی را در درونم به‌دقت تشخیص دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 49,
+      "subscale": "ابراز وجود (قاطعیت)",
+      "text": "می‌توانم هنگام ناراحتی از یک دوست، موضوع را محترمانه و صریح با او مطرح کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 50,
+      "subscale": "ابراز وجود (قاطعیت)",
+      "text": "برای جلوگیری از ناراحت شدن دیگران، اغلب خواسته‌های خودم را نادیده می‌گیرم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 51,
+      "subscale": "ابراز وجود (قاطعیت)",
+      "text": "در جلسات کاری بدون ترس از قضاوت، نظرات کارشناسی خودم را بیان می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 52,
+      "subscale": "احترام به خود",
+      "text": "از هویت، ویژگی‌های شخصیتی و مسیری که در زندگی طی کرده‌ام احساس رضایت دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 53,
+      "subscale": "احترام به خود",
+      "text": "پس از یک اشتباه کوچک، برای مدت طولانی خودم را بی‌ارزش و ناتوان می‌بینم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 54,
+      "subscale": "احترام به خود",
+      "text": "انتقادهای سازنده دیگران باعث فرو ریختن حس ارزشمندی درونی من نمی‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 55,
+      "subscale": "خودشکوفایی",
+      "text": "کارها و فعالیت‌هایی که انجام می‌دهم با علایق و ارزش‌های عمیق من هم‌راستاست.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 56,
+      "subscale": "خودشکوفایی",
+      "text": "احساس می‌کنم بخش بزرگی از استعدادهایم در زندگی بدون استفاده باقی مانده است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 57,
+      "subscale": "خودشکوفایی",
+      "text": "هر سال اهداف مشخصی برای یادگیری و رشد فردی خودم تعریف و دنبال می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 58,
+      "subscale": "استقلال رأی",
+      "text": "اگر به درستی کاری اطمینان داشته باشم، حتی بدون تأیید جمع آن را انجام می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 59,
+      "subscale": "استقلال رأی",
+      "text": "تنها تصمیم گرفتن درباره مسائل مهم زندگی مرا دچار اضطراب شدید می‌کند.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 60,
+      "subscale": "استقلال رأی",
+      "text": "مسئولیت کامل انتخاب‌ها و پیامدهای تصمیم‌هایم را بدون سرزنش دیگران می‌پذیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 61,
+      "subscale": "همدلی",
+      "text": "هنگام صحبت با دیگران، به حالات چهره و زبان بدن آن‌ها برای درک احساسشان توجه می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 62,
+      "subscale": "همدلی",
+      "text": "گاهی اطرافیان می‌گویند حرف‌هایم بدون توجه به احساسات آن‌ها و بیش از حد تند است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 63,
+      "subscale": "همدلی",
+      "text": "قبل از قضاوت کردن درباره رفتار کسی، سعی می‌کنم شرایط و فشارهای او را درک کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 64,
+      "subscale": "مسئولیت‌پذیری",
+      "text": "کمک کردن به همکاران و اعضای خانواده برای من اولویت اخلاقی بالایی دارد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 65,
+      "subscale": "مسئولیت‌پذیری",
+      "text": "در کارهای گروهی ترجیح می‌دهم فقط سهم حداقلی خودم را انجام دهم و کنار بکشم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 66,
+      "subscale": "مسئولیت‌پذیری",
+      "text": "نسبت به پیامدهای اجتماعی و محیط‌زیستی رفتارهای روزمره‌ام احساس تعهد می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 67,
+      "subscale": "روابط بین‌فردی",
+      "text": "به‌راحتی می‌توانم اعتماد دیگران را جلب کنم و فضای گفت‌وگوی صمیمی بسازم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 68,
+      "subscale": "روابط بین‌فردی",
+      "text": "احساس می‌کنم در برقراری صمیمیت واقعی با دیگران دیوار نامرئی وجود دارد.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 69,
+      "subscale": "روابط بین‌فردی",
+      "text": "در تعاملاتم قدردانی، احترام و توجه واقعی به طرف مقابل را نشان می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 70,
+      "subscale": "واقع‌گرایی",
+      "text": "پیش از نتیجه‌گیری درباره یک موضوع، شواهد واقعی و عینی را بررسی می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 71,
+      "subscale": "واقع‌گرایی",
+      "text": "اغلب تحت تأثیر هیجانات لحظه‌ای، نیت دیگران را بدتر از واقعیت تفسیر می‌کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 72,
+      "subscale": "واقع‌گرایی",
+      "text": "تصویر واقع‌بینانه‌ای از محدودیت‌ها و امکانات محیط کار و زندگی‌ام دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 73,
+      "subscale": "انعطاف‌پذیری",
+      "text": "اگر برنامه روزانه‌ام ناگهان تغییر کند، بدون تنش شدید برنامه جایگزین می‌سازم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 74,
+      "subscale": "انعطاف‌پذیری",
+      "text": "پذیرفتن دیدگاه‌های جدید که با عقاید قدیمی من تفاوت دارد برایم بسیار سخت است.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 75,
+      "subscale": "انعطاف‌پذیری",
+      "text": "در محیط‌ها و فرهنگ‌های کاری مختلف به‌سرعت خودم را وفق می‌دهم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 76,
+      "subscale": "حل مسئله",
+      "text": "برای مشکلات پیچیده، چندین راه‌حل جایگزین می‌نویسم و بهترین را انتخاب می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 77,
+      "subscale": "حل مسئله",
+      "text": "وقتی با مانع جدی روبه‌رو می‌شوم، آن‌قدر نگران می‌شوم که نمی‌توانم منطقی فکر کنم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 78,
+      "subscale": "حل مسئله",
+      "text": "پس از حل هر مشکل، بررسی می‌کنم چه تجربه‌ای برای آینده می‌توانم از آن بگیرم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 79,
+      "subscale": "تحمل فشار روانی",
+      "text": "حتی زیر فشار ضرب‌الاجل‌های سنگین، کیفیت کار و آرامش رفتاری‌ام را حفظ می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 80,
+      "subscale": "تحمل فشار روانی",
+      "text": "وقتی کارها طبق برنامه پیش نمی‌رود، به‌سرعت دچار آشفتگی و بی‌قراری شدید می‌شوم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 81,
+      "subscale": "تحمل فشار روانی",
+      "text": "در مواجهه با بحران‌های غیرمنتظره می‌توانم به دیگران نیز آرامش منتقل کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 82,
+      "subscale": "کنترل تکانه",
+      "text": "هنگام تحریک شدن یا شنیدن حرف تند، می‌توانم لحن آرام و کنترل‌شده‌ام را حفظ کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 83,
+      "subscale": "کنترل تکانه",
+      "text": "بسیار عجول هستم و وقتی چیزی می‌خواهم تحمل صبر کردن ندارم.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 84,
+      "subscale": "کنترل تکانه",
+      "text": "می‌توانم بین انگیزه لحظه‌ای و واکنش نهایی‌ام فاصله فکری ایجاد کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 85,
+      "subscale": "خوش‌بینی",
+      "text": "باور دارم با تلاش مستمر می‌توانم شرایط دشوار را به فرصت رشد تبدیل کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 86,
+      "subscale": "خوش‌بینی",
+      "text": "وقتی مشکلی پیش می‌آید، فوراً فکر می‌کنم همه‌چیز خراب شده و امیدی نیست.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 87,
+      "subscale": "خوش‌بینی",
+      "text": "در آغاز هر پروژه یا فصل جدیدی از زندگی، با روحیه مثبت و امیدوارانه وارد می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 88,
+      "subscale": "شادکامی",
+      "text": "از معاشرت با دوستان، تفریحات سالم و لحظات ساده روزمره لذت واقعی می‌برم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 89,
+      "subscale": "شادکامی",
+      "text": "احساس می‌کنم مدت‌هاست طعم شادی عمیق و بی‌دغدغه را نچشیده‌ام.",
+      "isReversed": true,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 90,
+      "subscale": "شادکامی",
+      "text": "حس شوخ‌طبعی سالمی دارم و می‌توانم به جنبه‌های طنزآمیز زندگی بخندم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    }
+  ],
+  "levels": [
+    {
+      "eqRange": "۱۳۰ به بالا",
+      "level": "استثنایی و بسیار بالا",
+      "interpretation": "مهارت‌های هیجانی پیشرفته؛ مناسب برای جایگاه‌های رهبری تحول‌آفرین"
+    },
+    {
+      "eqRange": "۱۱۵ تا ۱۲۹",
+      "level": "بالا و توانمند",
+      "interpretation": "ظرفیت تعاملی عالی و تاب‌آوری روانی مناسب"
+    },
+    {
+      "eqRange": "۸۵ تا ۱۱۴",
+      "level": "متوسط بهنجار",
+      "interpretation": "سازگاری هیجانی روزمره، همراه با فرصت‌هایی برای بهبود خودآگاهی"
+    },
+    {
+      "eqRange": "۷۰ تا ۸۴",
+      "level": "پایین و آسیب‌پذیر",
+      "interpretation": "دشواری در مدیریت بحران و نیاز به آموزش ابراز وجود"
+    },
+    {
+      "eqRange": "کمتر از ۷۰",
+      "level": "به شدت نیازمند مداخله",
+      "interpretation": "احتمال بروز نشانه‌های اضطرابی؛ توصیه به تمرین مهارت‌های تنظیم هیجان (DBT)"
+    }
+  ]
+}

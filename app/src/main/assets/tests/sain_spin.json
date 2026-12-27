@@ -1,0 +1,537 @@
+{
+  "id": "sain_spin",
+  "title": "مقیاس اضطراب اجتماعی (SAIN / SPIN+)",
+  "questions": [
+    {
+      "id": 1,
+      "subscale": "ترس",
+      "text": "از مواجهه، هم‌صحبتی یا تعامل رو در رو با افراد صاحب‌منصب و مسئول هراس دارم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 2,
+      "subscale": "فیزیولوژیک",
+      "text": "ترس از گلگون و سرخ شدن چهره‌ام در حضور دیگران باعث رنجش من می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 3,
+      "subscale": "ترس",
+      "text": "حضور در گردهمایی‌های اجتماعی بزرگ یا جشن‌ها در من احساس دلشوره ایجاد می‌کند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 4,
+      "subscale": "اجتناب",
+      "text": "از باز کردن سر صحبت با افرادی که نسبت به آن‌ها شناختی ندارم پرهیز می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 5,
+      "subscale": "ترس",
+      "text": "نقد شدن یا مورد سرزنش قرار گرفتن از جانب اطرافیان برایم اضطراب‌آور است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 6,
+      "subscale": "اجتناب",
+      "text": "بیم از تمسخر مانع از مشارکت من در امور گروهی یا صحبت در جمع می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 7,
+      "subscale": "فیزیولوژیک",
+      "text": "تعریق شدید دست‌ها و پیشانی در حضور دیگران احساس درماندگی در من ایجاد می‌کند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 8,
+      "subscale": "اجتناب",
+      "text": "از رفتن به محافلی که جمعیت زیادی در آن حضور دارند دوری می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 9,
+      "subscale": "اجتناب",
+      "text": "از قرار گرفتن در کانون توجه یا هدایت نگاه دیگران به سمتم اجتناب می‌ورزم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 10,
+      "subscale": "ترس",
+      "text": "گفت‌وگو با غریبه‌ها در اماکن عمومی تنش عصبی زیادی در من برمی‌انگیزد.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 11,
+      "subscale": "اجتناب",
+      "text": "از ارائه شفاهی، کنفرانس یا صحبت در تریبون‌های عمومی خودداری می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 12,
+      "subscale": "اجتناب",
+      "text": "هر تلاشی می‌کنم تا از قرار گرفتن در معرض ارزیابی یا انتقاد دور بمانم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 13,
+      "subscale": "فیزیولوژیک",
+      "text": "تجربه تپش قلب شدید هنگام مواجهه با دیگران مرا مضطرب می‌کند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 14,
+      "subscale": "ترس",
+      "text": "هراس دارم در حین اجرای کارهایم، دیگران عملکرد مرا زیر نظر بگیرند.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 15,
+      "subscale": "ترس",
+      "text": "نگرانی دائمی دارم که در نظر سایرین دستپاچه، ناتوان یا نادان جلوه کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 16,
+      "subscale": "اجتناب",
+      "text": "از ارتباط مستقیم با چهره‌های دارای نفوذ و مدیران پرهیز می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 17,
+      "subscale": "فیزیولوژیک",
+      "text": "لرزش صدا یا دستان حین سخن گفتن در جمع مایه عذاب روانی من است.",
+      "isReversed": false,
+      "isOfficialClinical": true
+    },
+    {
+      "id": 18,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از غذا خوردن یا نوشیدن در رستوران در حالی که دیگران ممکن است نگاه کنند می‌ترسم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 19,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از نوشتن، امضا کردن یا تایپ کردن زیر نگاه دیگران دچار تنش و لرزش دست می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 20,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "تلفن زدن به افراد ناشناس یا ادارات در حضور دیگران مرا به‌شدت مضطرب می‌کند.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 21,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از ورود به اتاق یا سالنی که بقیه از قبل در آن نشسته‌اند هراس دارم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 22,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از شرکت در مصاحبه‌های شغلی یا آزمون‌های شفاهی به‌شدت وحشت دارم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 23,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از طرح سوال در کلاس، سمینار یا جلسه کاری در حضور جمع خودداری می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 24,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از بیان مخالفت محترمانه با نظر کسی که خوب نمی‌شناسم می‌ترسم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 25,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "پس دادن کالای معیوب به فروشنده یا اعتراض به اشتباه در صورتحساب برایم بسیار دشوار است.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 26,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از انجام دادن کارهای اداری یا بانکی در فضاهای شلوغ اضطراب می‌گیرم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 27,
+      "subscale": "تکمیلی: اضطراب عملکردی",
+      "text": "از شرکت در جلسات آنلاین با دوربین روشن (ویدئوکال) احساس تنش شدید دارم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 28,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "در گفت‌وگوهای دونفره با غریبه‌ها نگرانم که سکوت سنگینی ایجاد شود و حرفی برای گفتن نداشته باشم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 29,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "برقرار کردن تماس چشمی مستقیم هنگام صحبت با دیگران برایم دشوار و استرس‌زاست.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 30,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "از رفتن به قرار ملاقات‌های عاطفی یا آشنایی جدید به‌شدت واهمه دارم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 31,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "وقتی کسی از من تعریف می‌کند، دستپاچه می‌شوم و نمی‌دانم چه واکنشی نشان دهم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 32,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "از دعوت کردن دوستان یا آشنایان به مهمانی به دلیل ترس از قضاوت شدن اجتناب می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 33,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "در جمع‌های خانوادگی بزرگ یا عروسی‌ها احساس تنش و تمایل شدید به ترک فضا دارم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 34,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "از شروع کردن یک گفت‌وگوی کوتاه (Small Talk) با همکاران یا همسایه‌ها پرهیز می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 35,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "نگرانم که در جمع حرف بی‌ربط یا خنده‌داری بزنم و باعث تمسخر شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 36,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "از ابراز احساسات واقعی‌ام (خشم یا ناراحتی) در برابر دیگران می‌ترسم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 37,
+      "subscale": "تکمیلی: اضطراب تعاملی",
+      "text": "در برابر درخواست‌های فروشندگان یا افراد مصر، به دلیل ترس از تنش نمی‌توانم نه بگویم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 38,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "در موقعیت‌های اجتماعی دچار خشکی دهان یا گرفتگی صدا می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 39,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "قبل از حضور در جمع دچار دل‌پیچه، حالت تهوع یا احساس فشار در معده می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 40,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "در جمع احساس تنگی نفس، نفس‌نفس زدن یا سنگینی قفسه سینه دارم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 41,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "هنگام اضطراب اجتماعی دچار سرگیجه، تاری دید یا احساس سبکی سر می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 42,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "عضلات شانه، گردن یا فک من در حضور دیگران به‌شدت منقبض و سفت می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 43,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "نگرانم دیگران متوجه لرزش صدا یا تند شدن تنفسم بشوند.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 44,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "در موقعیت‌های استرس‌زای اجتماعی دچار احساس گرگرفتگی ناگهانی در صورت و گردن می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 45,
+      "subscale": "تکمیلی: علائم فیزیولوژیک",
+      "text": "هنگام صحبت در جمع ذهنم ناگهان کاملاً خالی (Blank) می‌شود و کلماتم را گم می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 46,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "در مهمانی‌ها مدام با گوشی موبایلم مشغول می‌شوم تا مجبور به گفت‌وگو با دیگران نشوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 47,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "قبل از هر تماس تلفنی یا جلسه، جملاتم را بارها در ذهنم تمرین و حفظ می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 48,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "لباس‌های خاصی می‌پوشم تا تعریق یا سرخ شدن گردنم دیده نشود.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 49,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "در جلسات در ردیف‌های آخر یا کنار در خروجی می‌نشینم تا در معرض دید نباشم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 50,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "در گفت‌وگوها بیش از حد سوال می‌پرسم تا توجه روی طرف مقابل باشد نه روی من.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 51,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "بسیار آرام یا سریع صحبت می‌کنم تا زودتر نوبت صحبتم تمام شود.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 52,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "فقط در صورتی به مهمانی می‌روم که یک فرد آشنا و امن دقیقاً کنارم باشد.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 53,
+      "subscale": "تکمیلی: رفتارهای ایمنی‌بخش",
+      "text": "سعی می‌کنم چهره‌ام را کاملاً بی‌تفاوت یا بسیار کنترل‌شده نگه دارم تا استرسم لو نرود.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 54,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "باور دارم اگر دیگران متوجه اضطرابم شوند، مرا فردی ضعیف و بی‌کفایت خواهند دانست.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 55,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "معتقدم برای پذیرفته شدن در جمع باید همیشه بی‌نقص، باهوش و جذاب به نظر برسم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 56,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "اگر کسی در جمع بخندد، بلافاصله فکر می‌کنم دارند به من می‌خندند.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 57,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "تصور می‌کنم سکوت کوتاه در مکالمه نشان‌دهنده بی‌عرضگی اجتماعی من است.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 58,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "معتقدم کوچک‌ترین اشتباه در سخنرانی باعث بی‌آبرویی همیشگی من می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 59,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "احساس می‌کنم همه افراد حاضر در اتاق با دقت و نگاه منتقدانه مرا زیر نظر دارند.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 60,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "نگرانم که دیگران مرا فردی کسل‌کننده، عجیب یا غیرعادی تلقی کنند.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 61,
+      "subscale": "تکمیلی: باورهای شناختی",
+      "text": "ارزش خودم را شدیداً وابسته به تأیید و رضایت همه اطرافیان می‌دانم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 62,
+      "subscale": "تکمیلی: نشخوار پس از رویداد",
+      "text": "پس از پایان یک مهمانی یا جلسه، ساعت‌ها اشتباهات و جملاتم را در ذهنم سرزنش می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 63,
+      "subscale": "تکمیلی: نشخوار پس از رویداد",
+      "text": "خاطره یک لحظه دستپاچگی قدیمی هنوز بعد از ماه‌ها باعث شرمندگی شدیدم می‌شود.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 64,
+      "subscale": "تکمیلی: نشخوار پس از رویداد",
+      "text": "روزها قبل از یک رویداد اجتماعی، دچار اضطراب پیش‌بینی‌کننده و بی‌خوابی می‌شوم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 65,
+      "subscale": "تکمیلی: نشخوار پس از رویداد",
+      "text": "پس از هر تعامل، مدام به این فکر می‌کنم که آیا طرف مقابل از من بدش آمده است یا خیر.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 66,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "ترس از قضاوت اجتماعی باعث شده فرصت‌های شغلی یا ارتقای حرفه‌ای را از دست بدهم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 67,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "به دلیل اضطراب اجتماعی، دایره دوستان و شبکه حمایتی‌ام بسیار کوچک شده است.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 68,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "از شرکت در دوره‌های آموزشی حضوری یا کارگاه‌های تیمی به دلیل حضور جمع صرف‌نظر می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 69,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "اضطراب اجتماعی باعث شده در جلسات کاری ایده‌های خوبم را مطرح نکنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 70,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "گاهی به بهانه بیماری یا مشغله، در لحظه آخر قرارهای اجتماعی را لغو می‌کنم.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 71,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "ترس از حضور در جمع باعث افت کیفیت تفریحات و سفرهای من شده است.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    },
+    {
+      "id": 72,
+      "subscale": "تکمیلی: پیامدهای کارکردی",
+      "text": "احساس می‌کنم اضطراب اجتماعی مانع از نشان دادن شخصیت واقعی و توانمندی‌هایم شده است.",
+      "isReversed": false,
+      "isOfficialClinical": false
+    }
+  ],
+  "levels": [
+    {
+      "scoreRange": "۰ تا ۲۰",
+      "severity": "در دامنه طبیعی / حداقل",
+      "strategy": "حفظ مشارکت در جمع‌ها و تمرین سخنرانی در محافل کوچک"
+    },
+    {
+      "scoreRange": "۲۱ تا ۳۰",
+      "severity": "اضطراب اجتماعی خفیف",
+      "strategy": "به چالش کشیدن خطاهای شناختی (نظیر ذهن‌خوانی) و تمرین آرام‌سازی تنفسی"
+    },
+    {
+      "scoreRange": "۳۱ تا ۴۰",
+      "severity": "اضطراب اجتماعی متوسط",
+      "strategy": "مواجهه‌درمانی تدریجی با موقعیت‌های هراس‌آور و کاهش رفتارهای ایمنی‌بخش"
+    },
+    {
+      "scoreRange": "۴۱ تا ۵۰",
+      "severity": "اضطراب اجتماعی شدید",
+      "strategy": "روان‌درمانی فردی ساختاریافته (CBT) و بازسازی طرحواره‌های شرم و نقص"
+    },
+    {
+      "scoreRange": "۵۱ تا ۶۸",
+      "severity": "اضطراب فوق‌العاده شدید",
+      "strategy": "مداخله هم‌زمان روان‌پزشکی و روان‌درمانی فشرده"
+    }
+  ]
+}
