@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+    <!-- Soft Slate-Ice Background -->
+    <path
+        android:fillColor="#EEF2F9"
+        android:pathData="M0,0h320v240h-320z" />
+    <!-- Subtle geometric grid circle -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.5"
+        android:pathData="M160,26 A94,94 0 1,1 159.9,26 Z" />
+    <!-- Incoming beam -->
+    <path
+        android:strokeColor="#3B3B98"
+        android:strokeWidth="4"
+        android:pathData="M28,138 L124,118" />
+    <!-- Refracted light beams (9 intelligences spectrum) -->
+    <path android:fillColor="#3B3B98" android:fillAlpha="0.22" android:pathData="M188,108 L296,52 L296,74 L190,114 Z" />
+    <path android:fillColor="#0D9488" android:fillAlpha="0.26" android:pathData="M190,114 L296,84 L296,108 L192,122 Z" />
+    <path android:fillColor="#D97706" android:fillAlpha="0.28" android:pathData="M192,122 L296,118 L296,144 L194,132 Z" />
+    <path android:fillColor="#6366F1" android:fillAlpha="0.22" android:pathData="M194,132 L296,154 L296,180 L195,142 Z" />
+    <!-- Beam lines -->
+    <path android:strokeColor="#3B3B98" android:strokeWidth="2.5" android:pathData="M188,110 L292,62" />
+    <path android:strokeColor="#0D9488" android:strokeWidth="2.5" android:pathData="M190,118 L292,96" />
+    <path android:strokeColor="#D97706" android:strokeWidth="2.5" android:pathData="M193,127 L292,132" />
+    <path android:strokeColor="#6366F1" android:strokeWidth="2.5" android:pathData="M195,137 L292,168" />
+    <!-- Crystal Prism -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.92"
+        android:strokeColor="#3B3B98"
+        android:strokeWidth="3"
+        android:pathData="M160,54 L212,162 L108,162 Z" />
+    <path
+        android:fillColor="#0D9488"
+        android:fillAlpha="0.18"
+        android:pathData="M160,54 L212,162 L160,162 Z" />
+    <!-- Inner facets -->
+    <path
+        android:strokeColor="#0D9488"
+        android:strokeWidth="1.8"
+        android:pathData="M160,54 L160,162 M134,108 L186,108" />
+    <!-- Spark nodes -->
+    <path android:fillColor="#D97706" android:pathData="M160,54m-5,0a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#0D9488" android:pathData="M248,96m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#3B3B98" android:pathData="M256,66m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#D97706" android:pathData="M244,132m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+</vector>
